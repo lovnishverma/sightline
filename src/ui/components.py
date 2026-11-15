@@ -9,6 +9,29 @@ def _status_html(msg: str) -> str:
 def build_ui(assistant) -> gr.Blocks:
     auto_start_js = """
     function() {
+        if (!window.__sightline_shortcuts_wired) {
+            window.__sightline_shortcuts_wired = true;
+            document.addEventListener('keydown', function(e) {
+                if (e.target && (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA')) {
+                    return;
+                }
+                const key = e.key.toLowerCase();
+                if (key === 'd') {
+                    const btn = document.getElementById('btn-describe');
+                    if (btn) btn.click();
+                } else if (key === 'r') {
+                    const btn = document.getElementById('btn-realtime');
+                    if (btn) btn.click();
+                } else if (key === 'p') {
+                    const btn = document.getElementById('btn-repeat');
+                    if (btn) btn.click();
+                } else if (e.key === 'Escape') {
+                    const btn = document.getElementById('btn-stop');
+                    if (btn) btn.click();
+                }
+            });
+        }
+
         setInterval(function() {
             let clickTarget = function(btn) {
                 let text = (btn.textContent || btn.innerText || '').toLowerCase().trim();
@@ -26,7 +49,7 @@ def build_ui(assistant) -> gr.Blocks:
             
             // Check regular DOM
             document.querySelectorAll('button').forEach(clickTarget);
-        }, 1000); // Check every second indefinitely
+        }, 1000);
     }
     """
     with gr.Blocks(title=f"{CONFIG.APP_NAME} v{CONFIG.APP_VERSION}", js=auto_start_js, css=CSS) as demo:
@@ -65,7 +88,7 @@ def build_ui(assistant) -> gr.Blocks:
                     stop_btn = gr.Button("Stop (Esc)", elem_id="btn-stop")
                 
                 voice_dropdown = gr.Dropdown(
-                    choices=["English (US) - Aria", "Hindi - Swara"],
+                    choices=["English (US) - Aria", "English (US) - Guy", "English (UK) - Sonia", "Hindi - Swara", "Hindi - Madhur"],
                     value="English (US) - Aria",
                     label="Voice"
                 )

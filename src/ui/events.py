@@ -4,15 +4,17 @@ def wire_events(demo, components, assistant):
     c = components
 
     def handle_describe(webcam_img, upload_img, task, voice, question):
-        is_webcam = webcam_img is not None
-        img = webcam_img if is_webcam else upload_img
+        # Prioritize upload image if user supplied one (helpful for sample images / benchmark testing)
+        img = upload_img if upload_img is not None else webcam_img
+        is_webcam = (upload_img is None) and (webcam_img is not None)
+        
         if img is None:
-            return gr.update(), gr.update(), f'<div id="sightline-status">Please provide an image.</div>'
+            return gr.update(), gr.update(), f'<div id="sightline-status">Please provide an image or turn on camera.</div>'
             
         import numpy as np
         import cv2
-        # If the image came from the webcam, it is likely horizontally mirrored by Gradio.
-        # We must un-mirror it so text and spatial relationships are correct!
+        # If the image came from the webcam, it is horizontally mirrored by Gradio.
+        # We un-mirror it so text and spatial relationships are preserved correctly.
         if is_webcam and isinstance(img, np.ndarray):
             img = cv2.flip(img, 1)
             
@@ -43,11 +45,33 @@ def wire_events(demo, components, assistant):
         outputs=[c["rt_state"], c["realtime_btn"], c["status_bar"]]
     )
 
+    def handle_repeat():
+        from src.conversation.context import CONTEXT
+        text, audio = CONTEXT.get_last()
+        if text:
+            return text, audio, f'<div id="sightline-status">Repeating last description...</div>'
+        return gr.update(), gr.update(), f'<div id="sightline-status">No previous description to repeat.</div>'
+
+    c["repeat_btn"].click(
+        handle_repeat,
+        inputs=[],
+        outputs=[c["caption_box"], c["audio_player"], c["status_bar"]]
+    )
+
+    def handle_stop():
+        assistant.audio_finish_time = 0.0
+        return False, gr.update(value="Start Realtime (R)"), None, f'<div id="sightline-status">Playback stopped & Realtime paused</div>'
+
+    c["stop_btn"].click(
+        handle_stop,
+        inputs=[],
+        outputs=[c["rt_state"], c["realtime_btn"], c["audio_player"], c["status_bar"]]
+    )
+
     def handle_rt_stream(image, task, voice, question, is_active):
         if is_active is False:
             return gr.update(), gr.update(), f'<div id="sightline-status">Realtime Paused</div>'
         if not is_active:
-            # Fallback if None
             is_active = True
             
         if image is None:
@@ -55,7 +79,6 @@ def wire_events(demo, components, assistant):
             
         import numpy as np
         import cv2
-        # Un-mirror the webcam feed for backend processing
         if isinstance(image, np.ndarray):
             image = cv2.flip(image, 1)
             
@@ -68,4 +91,3 @@ def wire_events(demo, components, assistant):
         outputs=[c["caption_box"], c["audio_player"], c["status_bar"]],
         stream_every=3.0
     )
-
