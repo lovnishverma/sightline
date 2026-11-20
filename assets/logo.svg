@@ -1,4 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
-  <circle cx="12" cy="12" r="3"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="slGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="slGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded Squircle Badge Base (White) -->
+  <rect x="2" y="2" width="44" height="44" rx="12" fill="#ffffff" stroke="url(#slGrad)" stroke-width="2.2"/>
+  <!-- Optical Eye Contour -->
+  <path d="M10 24C13.5 16.5 18.5 13 24 13C29.5 13 34.5 16.5 38 24C34.5 31.5 29.5 35 24 35C18.5 35 13.5 31.5 10 24Z" stroke="url(#slGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center Pupil Aperture -->
+  <circle cx="24" cy="24" r="5.5" fill="url(#slGlow)"/>
+  <circle cx="24" cy="24" r="2.2" fill="#ffffff"/>
+  <!-- Horizontal SightLine Horizon -->
+  <line x1="5" y1="24" x2="10" y2="24" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="38" y1="24" x2="43" y2="24" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
