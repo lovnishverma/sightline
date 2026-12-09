@@ -59,6 +59,7 @@ data/
 
 # Keep manuscripts, paper deliverables, and submission packages local only (never push to GitHub)
 paper/
+outputs/
 submission_package/
 *.pdf
 *.docx
