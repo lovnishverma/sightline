@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Python-3.10-blue.svg" alt="Python 3.10" />
   <img src="https://img.shields.io/badge/PyTorch-2.5.1%2Bcu121-ee4c2c.svg" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Format-Springer%20LNCS-green.svg" alt="Springer LNCS" />
+  <a href="https://doi.org/10.5281/zenodo.25022718"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25022718.svg" alt="DOI: 10.5281/zenodo.25022718" /></a>
   <a href="https://unleashllm.in/#story/e2-sightline"><img src="https://img.shields.io/badge/Project%20Story-UnleashLLM-7c3aed.svg" alt="UnleashLLM Project Story" /></a>
 </p>
 
