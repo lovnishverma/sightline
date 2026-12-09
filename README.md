@@ -10,6 +10,11 @@
   <img src="https://img.shields.io/badge/Python-3.10-blue.svg" alt="Python 3.10" />
   <img src="https://img.shields.io/badge/PyTorch-2.5.1%2Bcu121-ee4c2c.svg" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Format-Springer%20LNCS-green.svg" alt="Springer LNCS" />
+  <a href="https://unleashllm.in/#story/e2-sightline"><img src="https://img.shields.io/badge/Project%20Story-UnleashLLM-7c3aed.svg" alt="UnleashLLM Project Story" /></a>
+</p>
+
+<p align="center">
+  <strong>Featured Project Story:</strong> <a href="https://unleashllm.in/#story/e2-sightline">https://unleashllm.in/#story/e2-sightline</a>
 </p>
 
 ---
