@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sightline"
-version = "2.0.0"
-description = "Priority-Weighted Scene-Change Gating for Redundancy-Aware Assistive Vision-Language Models"
+version = "1.0.0"
+description = "Reference-Anchored Scene-Change Gating for Energy-Aware Assistive Vision-Language Models"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -18,7 +18,7 @@ keywords = [
     "vision-language-models",
     "scene-change-detection",
     "perceptual-hashing",
-    "jetson"
+    "watchdog-pacing"
 ]
 classifiers = [
     "Programming Language :: Python :: 3",

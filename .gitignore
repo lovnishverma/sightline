@@ -44,8 +44,23 @@ ENV/
 test_omml.docx
 src/vision/priority_gate_backup.py
 
-# Raw heavy video files (if any in repo)
+# Raw heavy video files & downloaded benchmark caches
 *.mov
 *.mp4
 *.avi
+data/
+*.xdv
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
 !assets/
+
+# Keep manuscripts, paper deliverables, and submission packages local only (never push to GitHub)
+paper/
+submission_package/
+*.pdf
+*.docx
+*.docm
+SUBMISSION_NOTE.md

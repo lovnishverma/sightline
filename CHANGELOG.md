@@ -1,0 +1,25 @@
+# Revision Changelog (`CHANGELOG.md`)
+
+Tracks empirical reframing, split/protocol audits, baseline additions, hardware telemetry upgrades, and reference fixes across revisions of the SightLine manuscript.
+
+---
+
+## Latest Empirical Revision (Tasks 1–8)
+
+### 1. Thesis, Metrics, and Writing Cleanup
+- **Thesis Re-Framed Around Empirical Evidence:** Reframed Abstract, Introduction, Contributions, and Conclusion to report directly what fair testing demonstrates: a periodic or adaptive heartbeat supplies nearly all event-window coverage (`1.8% -> 99.9%` VIABench $W=15$, `9.5% -> 100.0%` PaSBench $[r,a]$); `Glimpse-style + WD` outperforms SightLine overall on public clips (`94.3%` supp., `0.0%` drops, `57.2%` duty, `73.5 FA/min`); and $4{\times}4$ ROI pooling, RGB histogram weighting, and perceptual-hash dead-zones provide minimal or net-negative efficiency gains on compressed streams. Removed self-referential labels and prior-draft comparison language.
+- **Coverage vs. Recognition Clarification:** Renamed temporal window hits from `recall` to **`event-window coverage`** throughout text, tables, and figures, explicitly stating primary metrics do not evaluate semantic hazard recognition on the 328-clip corpus, while adding a secondary **Florence-2 caption keyword-match score** (`7/8 = 87.5%` covered events on the 8-clip RTX 2050 case study).
+- **Drop-Induced GPU Duty Clarification & Table 4 Reconstruction:** Explicitly noted across text and tables that GPU duty reductions without 1-in-flight pacing are partly caused by busy-skip drops (`30.3%–92.4%`). Rebuilt Table 4 (`paper/generated/tab_ablations.tex`) with individual rows per variant and zero text overflow.
+
+### 2. Quantitative Updates from Reruns & Split/Baseline/Power Audits
+
+| Item | Previous Revision Value | Current Verified Value | Reason |
+| :--- | :--- | :--- | :--- |
+| **VIABench Split Strategy** | Clip-level stratified (`24` tune / `25` test; **`5/5` shared channels**) | **Channel-disjoint (`0/5` overlap):** `20` tune (`2` channels) / `29` test (`3` channels); `158` tune / `170` test total | Eliminated source-channel leakage audited in `configs/splits.json` (`split_audit.json`). |
+| **Tuning Budget & Objective** | Heterogeneous (`7–20` pts, `balanced` vs `endurance` vs `safety` objectives) | **Equal budget `N_grid = 8`** and single uniform objective `J` for all tunable gates (`tab_tuning.tex`) | Guaranteed fair comparison without asymmetric tuning advantage. |
+| **Watchdog-Augmented Baselines** | Change-only baselines without watchdog vs SightLine with adaptive `60/6` WD | Added adaptive `60/6` WD (`+ WD`) to **all 5 baseline families** + added **`1D Threshold dHash (eps=0, +WD)`** | Isolated feature score vs heartbeat effect; exposed `Glimpse-style (0.22) + WD` (`94.3%` supp., `0.0%` drops, `57.2%` duty, `73.5 FA/m`) & `VisualClaw-style + WD` parity. |
+| **Held-Out Test Headline Metrics (`SightLine Endurance` / `++`)** | Endurance `91.6%` supp, `49.7%` duty (`tau=0.30`); SL++ `88.6%` supp, `61.3%` duty (`tau=0.15`) on leaked split | Channel-disjoint equal-budget test (`n=170`): Endurance `91.2%` supp, `52.1%` duty (`30.3%` drop, `97.8%` VIA W15, `104.2 FA/m`, `tau=0.38`); SL++ `88.7%` supp, `62.9%` duty (`37.6%` drop, `99.9%` VIA W15, `149.6 FA/m`, `tau=0.34`) | Direct result of channel-disjoint split + uniform `J` tuning (`tuned_params.json`). |
+| **Static `T=15` Ablation** | `92.5%` supp, `65.4%` duty, `93.8%` VIA W15 | **`93.2%` supp, `66.0%` duty, `0.5%` drop, `100.0%` VIA W15, `100.0%` PaS `[r,a]`, `92.9 FA/m`, `273.1 ms` delay** | Fixed 0.50 s heartbeat outperforms `adaptive 60/6` across suppression, drops, false alarms, and delay on new test split. |
+| **Live RTX 2050 Case Study & GPU Power/Energy** | 4 clips (up to 20 s), duty cycle only (no GPU power log) | **8 held-out clips** (`<=30 s`, `174.1 s` total) + **`nvidia-smi` `1 s` power poll**: `8.53 W` idle, `15.9–17.9 W` active, `398.6 J/clip` continuous vs `195.3–348.9 J/clip` gated + `7/8` (`87.5%`) caption keyword match | Expanded live GPU hardware evaluation to real board power/energy (`J`) and semantic caption scoring (`live_gpu_scheduler.json`). |
+| **References & Venues (`references.bib`)** | `PaSBench` without ACL Anthology DOI, `OpenGlass` without pages, `WalkVLM-LR` / `AMAVA` / `SafeVid` mixed venues/authors | Verified ACL Anthology BibTeX for `PaSBench` (`2026.emnlp-main.1881`, `42889–42913`) & `OpenGlass` (`2026.acl-demo.82`, `829–839`); fixed `WalkVLM-LR` (`5` authors) & `SafeVid` authors; cited arXiv `@misc` for unconfirmed proceedings (`AMAVA`, `WalkVLM-LR`, `SafeVid`) | Direct verification against ACL Anthology and arXiv XML API (`UNVERIFIED.md`). |
+| **CPU Downsampling / AudioQueue** | Previously drafted vs benchmarked (`2.01/115.39 ms` earlier vs `1.34/96.13 ms` rerun) | All text/tables/ledger synchronized via `verify_ledger.py` to current `results/raw/cpu_latency_breakdown.json` (`1.340/1.352 ms` gate, `1.308 ms` OpenCV vs `96.13 ms` Pillow) & `audio_preemption_latency.json` (`0.401 ms` heap, `261.58 ms` SAPI5) | Guaranteed 100% numeric traceability and removed legacy Piper TTS / Jetson idle claims (`SUBMISSION_NOTE.md`). |

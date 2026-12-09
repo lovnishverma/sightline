@@ -71,11 +71,11 @@ def build_ui(assistant) -> gr.Blocks:
             <div style="display: flex; gap: 8px; flex-wrap: wrap;">
                 <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.8em; background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 5px 11px; border-radius: 8px; font-weight: 700; letter-spacing: 0.02em;">
                     <span style="width: 7px; height: 7px; border-radius: 50%; background: #2563eb;"></span>
-                    84.2% REDUNDANCY FILTERED
+                    REFERENCE-ANCHORED GATING
                 </span>
                 <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.8em; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; padding: 5px 11px; border-radius: 8px; font-weight: 700; letter-spacing: 0.02em;">
                     <span style="width: 7px; height: 7px; border-radius: 50%; background: #059669;"></span>
-                    &lt;3.5ms CPU GATE
+                    PRIORITY AUDIO PREEMPTION
                 </span>
             </div>
         </div>

@@ -1,0 +1,317 @@
+[
+  {
+    "Configuration": "Continuous (30 fps)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Continuous (30 fps)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Continuous (30 fps)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Continuous (30 fps)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Continuous (30 fps)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Periodic (k=6)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Periodic (k=6)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=6)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=6)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=6)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=12)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 17.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 91.5,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Periodic (k=12)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 17.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 91.5,
+    "Dyn_Recall_Pct": 0.0,
+    "Mean_Delay_Frames": null
+  },
+  {
+    "Configuration": "Periodic (k=12)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 17.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 91.5,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=12)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 17.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 91.5,
+    "Dyn_Recall_Pct": 65.31,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "Periodic (k=12)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 17.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 91.5,
+    "Dyn_Recall_Pct": 0.0,
+    "Mean_Delay_Frames": null
+  },
+  {
+    "Configuration": "Exact dHash (eps=0)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Exact dHash (eps=0)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Exact dHash (eps=0)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Exact dHash (eps=0)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "Exact dHash (eps=0)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 200.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 0.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Default (1D, tau=0.18, eps=7)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 1.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 99.5,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Default (1D, tau=0.18, eps=7)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 72.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 64.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Default (1D, tau=0.18, eps=7)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 1.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 99.5,
+    "Dyn_Recall_Pct": 0.0,
+    "Mean_Delay_Frames": null
+  },
+  {
+    "Configuration": "SightLine Default (1D, tau=0.18, eps=7)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 1.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 99.5,
+    "Dyn_Recall_Pct": 0.0,
+    "Mean_Delay_Frames": null
+  },
+  {
+    "Configuration": "SightLine Default (1D, tau=0.18, eps=7)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 1.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 99.5,
+    "Dyn_Recall_Pct": 0.0,
+    "Mean_Delay_Frames": null
+  },
+  {
+    "Configuration": "SightLine Adaptive (T=60/6, 1D, eps=7)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 4.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 98.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Adaptive (T=60/6, 1D, eps=7)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 72.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 64.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Adaptive (T=60/6, 1D, eps=7)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 15.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 92.5,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine Adaptive (T=60/6, 1D, eps=7)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "SightLine Adaptive (T=60/6, 1D, eps=7)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 6.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 97.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine++ (2D + ROI + Adaptive 60/6)",
+    "Scenario": "Scenario A (Static + Noise)",
+    "Inv_Mean": 4.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 98.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine++ (2D + ROI + Adaptive 60/6)",
+    "Scenario": "Scenario B (Ambulatory Drift)",
+    "Inv_Mean": 55.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 72.5,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine++ (2D + ROI + Adaptive 60/6)",
+    "Scenario": "Scenario C (Hazard Onset & Tracking)",
+    "Inv_Mean": 23.6,
+    "Inv_SD": 0.52,
+    "Supp_Pct": 88.2,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  },
+  {
+    "Configuration": "SightLine++ (2D + ROI + Adaptive 60/6)",
+    "Scenario": "Scenario D (Text-Dense Inspection)",
+    "Inv_Mean": 34.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 83.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 2.0
+  },
+  {
+    "Configuration": "SightLine++ (2D + ROI + Adaptive 60/6)",
+    "Scenario": "Scenario E (Dynamic Illumination)",
+    "Inv_Mean": 10.0,
+    "Inv_SD": 0.0,
+    "Supp_Pct": 95.0,
+    "Dyn_Recall_Pct": 100.0,
+    "Mean_Delay_Frames": 0.0
+  }
+]

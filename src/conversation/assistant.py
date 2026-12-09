@@ -55,29 +55,22 @@ class SightLineAssistant:
         }
         internal_task = task_map.get(task, "<DETAILED_CAPTION>")
         
-        # Multi-factor PrioritySceneGate evaluation
+        # Multi-factor PrioritySceneGate evaluation (timed on host CPU)
+        t_gate0 = time.perf_counter()
         should_invoke, change_score, breakdown = self.gate.evaluate_change(image)
+        gate_ms = (time.perf_counter() - t_gate0) * 1000.0
         self.last_breakdown = breakdown
         
-        # Check whether the visual scene has physically or perceptually changed:
-        # A scene is changed ONLY if visual hash dissimilarity, color appearance, or spatial motion exceeds threshold.
-        # If visual change is below threshold and a baseline description exists, the scene is CONSTANT!
-        visual_changed = bool(
-            breakdown.get('s_vis', 0.0) >= self.gate.threshold or
-            breakdown.get('s_mot', 0.0) >= self.gate.threshold or
-            breakdown.get('s_app', 0.0) >= self.gate.threshold
-        )
-        
-        # Priority Gate Suppression Check:
-        # As long as the visual scene is constant, keep Gate Suppression locked and active!
-        if not force and not visual_changed and internal_task != "<VQA>" and CONTEXT.last_text != "":
+        # Interactive UI wrapper suppresses when the composite gate does not trigger
+        # (unless forced or running interactive VQA on a new question).
+        if not force and not should_invoke and internal_task != "<VQA>" and CONTEXT.last_text != "":
             text, _ = CONTEXT.get_last()
             hud_html = render_gate_suppressed_hud(
                 change_score=change_score,
                 threshold=self.gate.threshold,
                 breakdown=breakdown,
-                latency_ms=2.8,
-                power_saved_w=9.65
+                latency_ms=gate_ms,
+                power_saved_w=None
             )
             return text, None, hud_html
 

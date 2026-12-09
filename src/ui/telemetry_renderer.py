@@ -9,13 +9,14 @@ def render_gate_suppressed_hud(
     change_score: float = 0.041,
     threshold: float = 0.180,
     breakdown: Optional[Dict[str, Any]] = None,
-    latency_ms: float = 2.8,
-    power_saved_w: float = 9.65
+    latency_ms: float = 1.4,
+    power_saved_w: Optional[float] = None
 ) -> str:
     """Render a minimalist, executive-tier suppression banner for white theme."""
     max_scale = 0.36
     pct_score = min(100.0, max(3.0, (change_score / max_scale) * 100))
     pct_thresh = min(100.0, max(3.0, (threshold / max_scale) * 100))
+    saved_chip = f'<span class="sl-chip">Est. Saved: <strong>~{power_saved_w:.1f}W</strong></span>' if power_saved_w is not None else '<span class="sl-chip">VLM: <strong>Skipped</strong></span>'
     
     return f"""
     <div class="sl-banner sl-banner-suppressed" role="status" aria-live="polite">
@@ -23,8 +24,8 @@ def render_gate_suppressed_hud(
             <span class="sl-dot sl-dot-amber"></span>
             <span class="sl-title amber">GATE SUPPRESSION ACTIVE</span>
             <span class="sl-tag amber">Redundancy Filtered</span>
-            <span class="sl-tag green">84.2% Compute Saved</span>
-            <span class="sl-caption">Scene is static • Forward pass bypassed to conserve battery</span>
+            <span class="sl-tag green">VLM Pass Skipped</span>
+            <span class="sl-caption">Scene unchanged below threshold • Forward pass bypassed</span>
         </div>
         
         <div class="sl-banner-right">
@@ -38,7 +39,7 @@ def render_gate_suppressed_hud(
             
             <div class="sl-chips">
                 <span class="sl-chip">Gate: <strong>{latency_ms:.1f}ms</strong></span>
-                <span class="sl-chip">Saved: <strong>~{power_saved_w:.1f}W</strong></span>
+                {saved_chip}
                 <span class="sl-chip">Context: <strong>Retained</strong></span>
             </div>
         </div>
@@ -129,8 +130,8 @@ def format_status(status_payload: Any) -> str:
                 change_score=status_payload.get("score", 0.041),
                 threshold=status_payload.get("threshold", 0.180),
                 breakdown=status_payload.get("breakdown", {}),
-                latency_ms=status_payload.get("latency_ms", 2.8),
-                power_saved_w=status_payload.get("power_saved_w", 9.65)
+                latency_ms=status_payload.get("latency_ms", 1.4),
+                power_saved_w=status_payload.get("power_saved_w", None)
             )
         elif "INVOK" in state:
             return render_gate_invoked_hud(

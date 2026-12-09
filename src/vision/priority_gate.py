@@ -33,6 +33,7 @@ class PrioritySceneGate:
         use_roi_motion: bool = False,
         roi_weight: float = 0.50,
         theta_roi: float = 0.08,
+        roi_grid: int = 4,
     ):
         tot = alpha + beta + gamma + delta
         self.alpha = alpha / tot
@@ -53,6 +54,9 @@ class PrioritySceneGate:
         self.use_roi_motion = use_roi_motion
         self.roi_weight = roi_weight
         self.theta_roi = theta_roi
+        if roi_grid not in (1, 2, 4, 8):
+            raise ValueError(f"roi_grid must divide 32 cleanly (1, 2, 4, 8); got {roi_grid}")
+        self.roi_grid = roi_grid
         
         self.hazard_vocabulary = hazard_vocabulary or {
             'car', 'vehicle', 'truck', 'bus', 'bicycle', 'motorcycle', 'scooter',
@@ -119,8 +123,9 @@ class PrioritySceneGate:
         diff = np.abs(cur_gray - prev_gray) / 255.0
         s_mot_global = float(np.mean(diff))
 
-        # 4x4 spatial block grid (8x8 pixel blocks in 32x32 thumbnail)
-        block_means = diff.reshape(4, 8, 4, 8).mean(axis=(1, 3))
+        # roi_grid x roi_grid spatial block grid inside 32x32 thumbnail
+        bs = 32 // self.roi_grid
+        block_means = diff.reshape(self.roi_grid, bs, self.roi_grid, bs).mean(axis=(1, 3))
         s_roi_max = float(block_means.max())
         mean_b = float(block_means.mean())
         std_b = float(block_means.std())

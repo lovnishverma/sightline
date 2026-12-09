@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "vlm_service_s": 0.38,
+  "grid_budget_per_method": 8,
+  "tuning_objective": "J = (2 * C_acc_span * S) / (C_acc_span + S) - 0.25 * max(0, D_gpu - 70)",
+  "framediff": {
+    "tau": 0.05
+  },
+  "framediff_wd": {
+    "tau": 0.22
+  },
+  "thresh_dhash": {
+    "tau": 0.12
+  },
+  "thresh_dhash_wd": {
+    "tau": 0.32
+  },
+  "glimpse": {
+    "tau": 0.02
+  },
+  "glimpse_wd": {
+    "tau": 0.22
+  },
+  "reducto": {
+    "feature": "pixel",
+    "tau": 0.18
+  },
+  "reducto_wd": {
+    "feature": "edge",
+    "tau": 0.2
+  },
+  "visualclaw": {
+    "tau": 0.01,
+    "h_dedup": 6
+  },
+  "visualclaw_wd": {
+    "tau": 0.22,
+    "h_dedup": 6
+  },
+  "endurance": {
+    "tau": 0.38,
+    "eps": 7.0,
+    "t_amb": 60,
+    "t_act": 6,
+    "t_cool": 6
+  },
+  "sightline_plus": {
+    "tau": 0.34,
+    "eps": 7.0,
+    "t_amb": 60,
+    "t_act": 6,
+    "t_cool": 6
+  }
+}

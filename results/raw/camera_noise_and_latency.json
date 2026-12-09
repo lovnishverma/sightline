@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-12-04T11:08:20Z",
+  "device_note": "Host Windows laptop webcam (index 0); NOT Jetson CSI/ISP hardware.",
+  "resolution": [
+    640,
+    480
+  ],
+  "frames_measured": 300,
+  "latency_breakdown": {
+    "capture_ms": {
+      "mean_ms": 27.022,
+      "std_ms": 8.347,
+      "p50_ms": 26.245,
+      "p95_ms": 44.213,
+      "max_ms": 61.684
+    },
+    "cvt_and_resize_to_160x120_ms": {
+      "mean_ms": 1.107,
+      "std_ms": 0.526,
+      "p50_ms": 0.86,
+      "p95_ms": 1.778,
+      "max_ms": 4.349
+    },
+    "gate_evaluate_ms": {
+      "mean_ms": 3.541,
+      "std_ms": 1.636,
+      "p50_ms": 3.072,
+      "p95_ms": 5.954,
+      "max_ms": 9.437
+    },
+    "end_to_end_cam_to_gate_ms": {
+      "mean_ms": 31.671,
+      "std_ms": 8.435,
+      "p50_ms": 30.313,
+      "p95_ms": 47.623,
+      "max_ms": 66.953
+    }
+  },
+  "noise_calibration": {
+    "sigma_temporal_diff_dn": 3.2352,
+    "sigma_sensor_est_dn": 2.2877,
+    "sigma_dhash_grad_diff_dn": 1.5059,
+    "sigma_dhash_flat_region_dn": 10.2911,
+    "flat_region_cells": 39,
+    "eps_sweep": [
+      {
+        "eps_dn": 0.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.09069,
+        "max_hamming_dist": 0.16406,
+        "eps_over_sigma_diff_temporal": 0.0,
+        "eps_over_sigma_dhash_flat": 0.0
+      },
+      {
+        "eps_dn": 1.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.1038,
+        "max_hamming_dist": 0.1875,
+        "eps_over_sigma_diff_temporal": 0.31,
+        "eps_over_sigma_dhash_flat": 0.1
+      },
+      {
+        "eps_dn": 2.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.10583,
+        "max_hamming_dist": 0.19336,
+        "eps_over_sigma_diff_temporal": 0.62,
+        "eps_over_sigma_dhash_flat": 0.19
+      },
+      {
+        "eps_dn": 3.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.11505,
+        "max_hamming_dist": 0.19727,
+        "eps_over_sigma_diff_temporal": 0.93,
+        "eps_over_sigma_dhash_flat": 0.29
+      },
+      {
+        "eps_dn": 5.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.08742,
+        "max_hamming_dist": 0.17188,
+        "eps_over_sigma_diff_temporal": 1.55,
+        "eps_over_sigma_dhash_flat": 0.49
+      },
+      {
+        "eps_dn": 7.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.07622,
+        "max_hamming_dist": 0.15039,
+        "eps_over_sigma_diff_temporal": 2.16,
+        "eps_over_sigma_dhash_flat": 0.68
+      },
+      {
+        "eps_dn": 10.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.06053,
+        "max_hamming_dist": 0.12695,
+        "eps_over_sigma_diff_temporal": 3.09,
+        "eps_over_sigma_dhash_flat": 0.97
+      },
+      {
+        "eps_dn": 12.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.06465,
+        "max_hamming_dist": 0.13672,
+        "eps_over_sigma_diff_temporal": 3.71,
+        "eps_over_sigma_dhash_flat": 1.17
+      },
+      {
+        "eps_dn": 15.0,
+        "any_bit_flip_frames_pct": 100.0,
+        "mean_hamming_dist": 0.0601,
+        "max_hamming_dist": 0.11914,
+        "eps_over_sigma_diff_temporal": 4.64,
+        "eps_over_sigma_dhash_flat": 1.46
+      }
+    ]
+  }
+}

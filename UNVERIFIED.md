@@ -1,0 +1,14 @@
+# Unverified Items & External Dependencies (`UNVERIFIED.md`)
+
+All items below could **not** be hardware-executed or publisher-verified in this workspace and are excluded from factual result claims in `submission_package/SightLine_Submission_Final.tex`.
+
+| Item | Current Status | Reason / Verification Gap | Manuscript Handling |
+| :--- | :--- | :--- | :--- |
+| **Live Jetson Orin Nano `tegrastats`, NVMM ISP, & Battery Discharge** | Not executed | Physical Jetson Orin Nano and inline battery meter not attached to workstation (`RTX 2050` laptop GPU used instead). | Title uses *Edge-Class GPU*; datasheet range (`1.85–11.50 W`) explicitly labeled **unverified datasheet calculation** in both text and Table 6. |
+| **Proceedings Pagination for SafeVid (`zhang2025safevid`) & External Repository Archive** | Cite arXiv / verify publisher pagination | `klein2026amava` (`10.5220/0014289700004067`) and `li2025walkvlmlr` (`10.1109/ICASSP55912.2026.11464758`) DOIs are confirmed; `zhang2025safevid` (`arXiv:2505.04488`) and `liu2026viabench` (`arXiv:2607.14660`) remain arXiv records. | `references.bib` cites verified DOIs where confirmed and canonical `@misc` arXiv records otherwise. |
+| **PaSBench Uploader / Subject Grouping** | Stratified 50/50 at clip level | Official `test_annotations.csv` exposes no subject or uploader IDs (`smarthome` and `smarthome_fp` come from Toyota Smarthome). | Reported transparently in Section 4.1 & `results/processed/split_audit.json` alongside channel-disjoint (`0/5` overlap) VIABench split. |
+| **Self-Recorded Indian/NIELIT Egocentric Dataset & Human Kappa** | Protocol & scripts ready | Requires real wearable recordings, consent forms, blurring, and two human annotators (`data_collection/PROTOCOL.md`). | Listed strictly as an unexecuted protocol (zero self-recorded clips). |
+| **BLV Human-Subject Study ($N=24$ / $N=38$ Protocol)** | IRB-pending protocol | No IRB approval obtained; zero BLV participants recruited or tested. | Reported strictly as unexecuted future work. |
+| **Two-Rater FMEA Reliability** | Author-estimated | Single-author engineering risk notes only (no independent second-rater scoring). | Confined to Appendix B labeled *preliminary author-estimated (unvalidated)*. |
+| **Speaker-to-Ear Acoustic Probe** | Heap preemption & SAPI5 timed | Transducer-to-microphone bone-conduction acoustic latency not physically probed. | Scoped strictly to Python heap preemption (`0.401 ms`) + Windows SAPI5 synthesis (`261.58 ms`). |
+| **Zenodo DOI Archive Minting & Anonymized Review Mirror** | Local git repo ready | Minting a live Zenodo DOI requires pushing a git release tag with maintainer credentials. | No placeholder DOI asserted in `submission_package/SightLine_Submission_Final.tex`; maintainers should push release tag & add DOI post-archival. |

@@ -1,312 +1,65 @@
 <p align="center">
-  <img src="assets/logo.svg" width="110" height="110" alt="SightLine Brand Logo" />
+  <img src="assets/logo.svg" width="100" height="100" alt="SightLine Logo" />
 </p>
 
 <h1 align="center">SightLine</h1>
-<h3 align="center">Priority-Weighted Scene-Change Gating for Redundancy-Aware Assistive Vision-Language Models</h3>
+<h3 align="center">SightLine: Reference-Anchored Scene-Change Gating for Energy-Aware Assistive Vision-Language Models</h3>
 
 <p align="center">
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%2B-blue.svg" alt="Python 3.10+" /></a>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.0%2B-ee4c2c.svg" alt="PyTorch 2.0+" /></a>
-  <a href="tests/"><img src="https://img.shields.io/badge/Tests-29%2F29%20Passing-brightgreen.svg" alt="Tests: 29/29 Passing" /></a>
-  <a href="paper/"><img src="https://img.shields.io/badge/Paper-IEEE%20Format-orange.svg" alt="Research Paper" /></a>
-  <a href="https://developer.nvidia.com/embedded/jetson-orin-nano-developer-kit"><img src="https://img.shields.io/badge/Edge%20Hardware-Jetson%20Orin%20Nano-76b900.svg" alt="Edge Hardware" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/Python-3.10-blue.svg" alt="Python 3.10" />
+  <img src="https://img.shields.io/badge/PyTorch-2.5.1%2Bcu121-ee4c2c.svg" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/Format-Springer%20LNCS-green.svg" alt="Springer LNCS" />
 </p>
 
 ---
 
-## 📌 Table of Contents
+## Scope & Research Thesis
 
-- [Overview & Motivation](#-overview--motivation)
-- [Key Engineering Contributions](#-key-engineering-contributions)
-- [System Architecture](#-system-architecture)
-- [Mathematical Formulation](#-mathematical-formulation)
-- [Interactive Web Application & UI](#-interactive-web-application--ui)
-- [Benchmark Results & Hardware Telemetry](#-benchmark-results--hardware-telemetry)
-- [Installation & Quickstart](#-installation--quickstart)
-- [Docker Deployment](#-docker-deployment)
-- [Running Tests & Benchmarks](#-running-tests--benchmarks)
-- [Repository Structure](#-repository-structure)
-- [Limitations & Ethical Disclaimers](#-limitations--ethical-disclaimers)
-- [Citation](#-citation)
+**SightLine** is an empirical systems study comparing multi-factor reference-anchored CPU gating against simpler watchdog-backed 1-in-flight pacing ahead of local `microsoft/Florence-2-base` (FP16) inference on a single-worker `NVIDIA GeForce RTX 2050` Laptop GPU for blind and low-vision (BLV) assistive workflows (note: interactive CLI defaults in `src/config.py` and `configs/default_profiles.yaml` default to `microsoft/Florence-2-large-ft` unless overridden via `SIGHTLINE_MODEL_NAME`).
+
+> **Important Scope Statement:** SightLine runs end-to-end on workstation hardware and is evaluated on public datasets (`VIABench` MIT, `PaSBench-Video` CC-BY-NC-4.0) with channel-disjoint VIABench splits. It is **not field-validated**, **not a certified medical or mobility aid**, **has not been measured on physical Jetson Orin Nano hardware**, and **has not undergone BLV human-subject testing** (see [`UNVERIFIED.md`](UNVERIFIED.md)). No benchmark video files are redistributed in this repository.
 
 ---
 
-## 📖 Overview & Motivation
+## Key Empirical Findings (Verified by `scripts/verify_ledger.py`)
 
-Wearable assistive systems powered by vision-language models (VLMs) offer rich, human-like scene comprehension for blind and low-vision (BLV) individuals. However, continuous frame-by-frame VLM execution imposes prohibitive computational and energy burdens on wearable edge hardware:
-- **Active Power Draw:** $>11.5\text{ W}$ continuous load on edge SoCs (NVIDIA Jetson Orin Nano).
-- **Inference Latency:** $\sim 380\text{ ms}$ forward pass per frame on compact GPUs.
-- **Battery Life Depletion:** Complete battery exhaustion within $2.8\text{ hours}$ on a standard $32.56\text{ Wh}$ pack, accompanied by severe thermal throttling.
+Evaluated across **328 real videos (180.99 min / 3.017 h, 291,461 frames)**—**49 VIABench clips** (channel-disjoint `0/5` overlap: `20` tuning / `29` test) and **279 PaSBench Daily Life clips** (`138` tuning / `141` test)—with equal-budget (`N_grid = 8`) uniform tuning (`n = 158`) and held-out evaluation (`n = 170`):
 
-Naive solutions like periodic downsampling (e.g., 2–5 Hz) fail in real-world scenarios: they either miss sudden safety-critical hazards or introduce intolerable cognitive audio lag during fast motion.
-
-**SightLine** resolves this bottleneck with an ultra-lightweight, multi-cue, CPU-side scene-change gate executing in **$<3.5\text{ ms}$ per frame** on downsampled thumbnails ($32 \times 32$). SightLine filters out **$84.2\% \pm 1.4\%$ of redundant forward passes** while preserving **100% hazard recall**, extending operational battery runtime from **$2.83\text{ hours}$ to $4.33\text{ hours}$ (+53.0%)** on edge hardware.
+1. **Frame-Count Watchdogs Drive Accepted-Pass Arrival Coverage:** Disabling the watchdog collapses SightLine++ accepted-pass $W=15$ arrival coverage (start timestamp only) on VIABench from **`99.9%` to `1.8%`** and PaSBench $[r,a]$ accepted-pass arrival coverage from **`100.0%` to `9.5%`**. Adding the same adaptive `60/6`-frame heartbeat lifts every tuned change detector to **`96.6%–99.9%` VIABench W15** and **`100.0%` PaSBench** accepted-pass arrival coverage; static **`T=15` frames** hits `93.2%` suppression, `0.5%` drops, `66.0%` modeled worker occupancy, `100.0%` arrival coverage, and `92.9 trig/min` no-risk gate triggers (varying in elapsed seconds across 10–30 fps clips).
+2. **Simpler $\le 1$-in-Flight Baselines Outperform Multi-Factor SightLine on Public Data:** Paired with the `60/6`-frame heartbeat, reimplemented **`Glimpse-style (0.22) + WD`** reaches **`94.3%` suppression, `0.0%` drops, `57.2%` modeled occupancy, `98.7%` VIABench W15, `100.0%` PaSBench `[r,a]` accepted-pass arrival coverage, and `73.5 trig/min`**—beating `SightLine Endurance` (`91.2%` supp., `52.1%` occ., `30.3%` drops, `104.2 trig/min`) and `SightLine++` (`88.7%` supp., `62.9%` occ., `37.6%` drops, `149.6 trig/min`). Dead-zone $\varepsilon \in [0, 15]$, RGB histogram ($\beta=0.20$), cooldown ($T_{\mathrm{cool}}=6$ vs `0`: exact `0.0` diff), and $4\times 4$ ROI pooling show zero or net-negative efficiency gains on compressed video.
+3. **Live RTX 2050 GPU-Board Power (`nvidia-smi` 1 s poll) & Caption Keyword Case Study (8 Held-Out Clips, 174.1 s):** Idle GPU board power is **`8.53 W`** (`618.9 MiB` peak VRAM). Sampled-power-derived GPU-board active-run energy estimates (excluding CPU, display, RAM, and camera draw) are **`398.6 J/clip`** for frame-triggered Continuous (`17.9 W`, `91.5%` drops); `Periodic k=12` `278.7 J` (`29.5%` drops); `Glimpse-style + WD` **`339.0 J` (`0.0%` drops, `8/8` accepted-pass arrival, `7/8` caption keyword match)**; `SightLine Endurance Closed-Loop` `306.1 J` (`81.0%` VLM-worker occupancy, `54.8%` drops, `8/8` arrival, `7/8` cap match). Even when every window sees an accepted-pass arrival (`8/8`), raw Florence-2 `<CAPTION>` matches ground-truth annotation keywords on **`7/8` (87.5%)** events.
 
 ---
 
-## 🚀 Key Engineering Contributions
+## Reproducing All Results & Verifying the Ledger
 
-1. **Ultra-Fast Edge CPU Gating ($<3.5\text{ ms}$):** Evaluates multi-cue perceptual dissimilarity entirely on the host CPU using lightweight $32\times32$ downsampled frames before invoking expensive GPU vision models.
-2. **Dead-Zone Noise Robustness ($\varepsilon = 7.0$):** Dual-axis 2D gradient perceptual hashing with calibrated dead-zone thresholding eliminates false triggers caused by CMOS sensor thermal jitter and head micro-tremors (resolving Failure Mode FM-02).
-3. **Quadrant Spatial ROI Max-Pooling:** Captures localized obstacle encroachment (e.g., an approaching cyclist or hanging branch) across an $8\times8$ pixel quadrant grid even when global frame variance is negligible.
-4. **Causally Persisted Hazard Latching:** Persists hazard awareness across temporal windows with latch cooldown protection and visual motion override.
-5. **Two-Rate Adaptive Watchdog:** Dynamically switches between high-cadence monitoring ($1.0\text{ s}$ during motion/hazard) and paced ambient intervals ($4.0\text{ s}$ during rest).
-6. **Preemptive 4-Tier Audio Scheduling:** Audio dispatch engine with immediate preemption for safety-critical hazard alerts over background ambient descriptions.
-
----
-
-## 🏛️ System Architecture
-
-<p align="center">
-  <img src="experiments/figures/fig1_architecture.png" width="92%" alt="SightLine Architecture Overview" />
-</p>
-
-The end-to-end edge pipeline operates as follows:
-
-```text
-               [ 1080p Video Stream @ 30 fps ]
-                             │
-                             ▼
-              [ Hardware ISP Downsampler (32×32) ]
-                             │
-            ┌────────────────┴────────────────┐
-            ▼                                 ▼
-   [ 2D Dual-Axis dHash ]           [ 48-Bin Color Hist ]
-   (Dead-Zone eps = 7.0)            (Appearance Proxy)
-            │                                 │
-            └────────────────┬────────────────┘
-                             ▼
-             [ Composite Dissimilarity S(t) ]
-                             │
-            ┌────────────────┴────────────────┐
-            ▼                                 ▼
-   [ Global S(t) >= tau ]            [ Spatial ROI Max-Pool ]
-            │                        (M_max >= tau_mot)
-            └────────────────┬────────────────┘
-                             ▼
-           [ Two-Rate Watchdog / Cooldown Check ]
-                             │
-            ├─── Suppressed (<3.5 ms CPU) ──> Maintain Cached Speech
-            │
-            ▼ Triggered
-     [ Edge VLM Forward Pass ] ──────> Florence-2 (FP16 / 380 ms GPU)
-            │
-            ▼
-     [ 4-Tier Audio Queue ] ─────────> Hazard Preemption (Eq. 11)
-            │
-            ▼
-     [ Speech Synthesis ] ───────────> Multilingual Audio (Edge-TTS / Piper)
-```
-
----
-
-## 📐 Mathematical Formulation
-
-The composite scene-change score $S(t)$ fuses four complementary cues:
-
-$$S(t) = \alpha \cdot S_{\text{vis}}(t) + \beta \cdot S_{\text{app}}(t) + \gamma \cdot S_{\text{mot}}(t) + \delta \cdot S_{\text{haz}}(t)$$
-
-Where:
-- **$S_{\text{vis}}(t)$ (Perceptual 2D dHash):** Normalized Hamming distance across both horizontal and vertical pixel gradient differences with dead-zone noise filtering ($\varepsilon = 7.0$):
-  $$\Delta_h = \text{pixels}_{x} - \text{pixels}_{x+1}, \quad \text{bit} = (\Delta > \varepsilon)$$
-- **$S_{\text{app}}(t)$ (Color Appearance Proxy):** Cosine dissimilarity over an L2-normalized 48-bin RGB color histogram ($16\text{ bins/channel}$):
-  $$S_{\text{app}}(t) = 1.0 - \cos(\mathbf{h}_t, \mathbf{h}_{\text{ref}})$$
-- **$S_{\text{mot}}(t)$ (Quadrant ROI Motion):** Fused global Mean Absolute Difference (MAD) and localized quadrant max-pooling:
-  $$S_{\text{mot}}(t) = (1 - w_{\text{roi}}) \cdot S_{\text{mot, global}} + w_{\text{roi}} \cdot S_{\text{roi, max}}$$
-- **$S_{\text{haz}}(t)$ (Persisted Hazard State):** Latch state asserting hazard continuity with cooldown protection:
-  $$S_{\text{haz}}(t) = \begin{cases} 0.0 & \text{if } c_{\text{alert}} < T_{\text{cool}} \text{ and } S_{\text{mot}} < \theta_{\text{override}} \\ z_{\text{cached}} & \text{otherwise} \end{cases}$$
-
-An inference forward pass is dispatched if and only if:
-$$\text{Invoke}(t) = \mathbb{I}\left(S(t) \ge \tau \;\lor\; \Delta t_{\text{last}} \ge T_{\text{watchdog}}\right)$$
-
-Default calibrated hyperparameters: $\alpha = 0.25, \beta = 0.20, \gamma = 0.30, \delta = 0.25, \tau = 0.180, \varepsilon = 7.0$.
-
----
-
-## 💻 Interactive Web Application & UI
-
-SightLine includes a publication-grade, accessible web interface built on Gradio with real-time video streaming, camera flip calibration, and dynamic telemetry.
-
-### Features
-- **Pristine Minimalist Theme:** Clean white layout with subtle slate accents, high-contrast readable typography, and ergonomic touch targets.
-- **Dynamic Priority Gate Banner:** Displays real-time gating telemetry:
-  - `[GATE SUPPRESSION ACTIVE]`: Locks onto the screen as long as the scene remains static, visually showing the threshold needle ($\Delta < \tau$) and edge compute preserved.
-  - `[VLM INVOCATION ACTIVE]`: Illuminates whenever significant motion or an obstacle enters the frame.
-- **Vision Modes:** Quick Glance, Detailed Scene, Immersive Description, Read Text (OCR), and Visual Question Answering (VQA).
-- **Multilingual TTS:** Instant speech synthesis in English (US/UK) and Hindi (Swara/Madhur) with automatic translation.
-- **Keyboard Shortcuts:** `D` (Describe), `R` (Toggle Realtime), `P` (Repeat Last Description), `Esc` (Stop/Pause).
-
-### Starting the Web UI
-```bash
-python app.py
-```
-Open **`http://localhost:7860`** in any web browser.
-
----
-
-## 📊 Benchmark Results & Hardware Telemetry
-
-### Controlled Multi-Event Synthetic Benchmark (10 Seeds, 95% CI)
-
-| Configuration | Suppression Rate (%) | Hazard Recall (%) | Mean Gate Latency | Jetson Orin Nano Runtime (32.56 Wh) |
-|:---|:---:|:---:|:---:|:---:|
-| Continuous Streaming (30 fps) | $0.0\% \pm 0.0\%$ | $100.0\% \pm 0.0\%$ | $0.00\text{ ms}$ | $2.83\text{ hours}$ |
-| Periodic Sampling ($k=6$, 5 Hz) | $83.3\% \pm 0.0\%$ | $80.0\% \pm 12.0\%$ | $0.00\text{ ms}$ | $2.83\text{ hours}^*$ |
-| Periodic Sampling ($k=12$, 2.5 Hz)| $91.7\% \pm 0.0\%$ | $50.0\% \pm 15.0\%$ | $0.00\text{ ms}$ | $2.96\text{ hours}$ |
-| Naive Frame-Diff ($\tau=0.08$) | $76.2\% \pm 3.1\%$ | $70.0\% \pm 14.0\%$ | $1.82 \pm 0.08\text{ ms}$ | $3.58\text{ hours}$ |
-| Exact Perceptual Hash ($\varepsilon=0.0$) | $0.0\% \pm 0.0\%$ | $100.0\% \pm 0.0\%$ | $2.14 \pm 0.11\text{ ms}$ | $2.83\text{ hours}$ |
-| **SightLine Default (Full Pipeline)** | **$84.2\% \pm 1.4\%$** | **$100.0\% \pm 0.0\%$** | **$2.41 \pm 0.12\text{ ms}$** | **$4.33\text{ hours}$ (+53.0%)** |
-
-*\*Note: Under periodic 5 Hz sampling ($k=6$), VLM forward pass latency ($380\text{ ms}$) exceeds frame period ($200\text{ ms}$), holding the GPU at 100% duty cycle.*
-
-### Empirical Hardware Profile
-- **SoC:** NVIDIA Jetson Orin Nano (6-core ARM Cortex-A78AE, 1024-core Ampere GPU).
-- **Idle System Power:** $1.85\text{ W}$.
-- **VLM Forward Pass Active Draw:** $11.50\text{ W}$ (Florence-2 FP16 via TensorRT/PyTorch).
-- **Physical Egocentric 1080p Video:** Maintains **$67.5\%$ suppression** against continuous camera shake and sensor thermal noise.
-
----
-
-## 🛠️ Installation & Quickstart
-
-### Prerequisites
-- Python 3.10+
-- PyTorch 2.0+ (CUDA recommended for GPU acceleration)
-- Git
-
-### 1. Clone & Set Up Environment
-```bash
-git clone https://github.com/lovnishverma/sightline.git
-cd sightline
-
-# Create and activate virtual environment
-python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# Linux/macOS:
-source .venv/bin/activate
-```
-
-### 2. Install Dependencies
 ```bash
 pip install -r requirements.txt
-pip install -e ".[dev]"
+bash run_all.sh
+```
+On Windows PowerShell (where `pdflatex` may be absent), compile the standalone submission source via [Tectonic](https://tectonic-typesetting.github.io/):
+```powershell
+tectonic submission_package\SightLine_Submission_Final.tex
 ```
 
-### 3. Launch Application
-```bash
-python app.py
-```
-Access the application at `http://localhost:7860`.
+Modular scripts & artifacts:
+- `pytest tests/ -v` — Run all `35` unit, state-machine, audio-queue, baseline+WD parity, kappa/merge, and fast-cache equivalence tests.
+- `scripts/download_real_datasets.py` — Deterministically curate VIABench (channel-disjoint `0/5` overlap -> `configs/splits.json`, `results/processed/split_audit.json`) + PaSBench-Video (`results/processed/dataset_manifest.csv`).
+- `scripts/build_real_feature_cache.py` — Cache preview features locally under `data/cache/`.
+- `scripts/run_real_experiments.py` — Run equal-budget (`N_grid = 8`) tuning on `n=158` and held-out evaluations/ablations on `n=170`.
+- `scripts/run_live_gpu_scheduler.py` — Execute live 8-clip Florence-2 FP16 RTX 2050 case study with 1 s `nvidia-smi` power logging and caption keyword scoring.
+- `scripts/measure_camera_noise_and_latency.py`, `scripts/bench_cpu_latency.py`, `scripts/bench_audio_preemption.py`, `scripts/run_synthetic_sanity.py` — Hardware latency/noise and synthetic Scenario A–E sanity suite.
+- `scripts/build_paper_tables.py`, `scripts/generate_paper_figures.py`, `scripts/verify_ledger.py` — Regenerate `submission_package/generated/*.tex`, `submission_package/figures/*`, verify ledger consistency, and compile `submission_package/SightLine_Submission_Final.pdf` (copied to `paper/SightLine.pdf`).
 
 ---
 
-## 🐳 Docker Deployment
+## Repository Structure
 
-A containerized deployment is available for headless edge servers and cloud instances:
-
-```bash
-# Build the Docker image
-docker build -t sightline:latest .
-
-# Run container with port forwarding (GPU passthrough optional)
-docker run -d --gpus all -p 7860:7860 sightline:latest
-```
-
----
-
-## 🧪 Running Tests & Benchmarks
-
-### Comprehensive Test Suite (29 Tests)
-The test bench validates state transitions, Algorithm 1 cooldown logic, watchdog timers, and audio queue priorities:
-```bash
-pytest tests/ -v
-```
-
-### Real-Video Ablation Benchmark
-Run the 12-configuration evaluation on recorded egocentric video sequences:
-```bash
-python scripts/run_ablation_real_video.py
-```
-Output files will be generated in:
-- `results/processed/ablation_real_video_summary.csv`
-- `results/raw/ablation_real_video_raw.json`
-- `results/metadata/environment_metadata.json`
-
----
-
-## 📁 Repository Structure
-
-```text
-sightline/
-├── assets/
-│   └── logo.svg               # Scalable brand vector logo
-├── configs/                   # Hyperparameter and runtime YAML profiles
-├── experiments/               # Empirical evaluation scripts & publication figures
-│   └── figures/               # Figures 1–6 (Architecture, Decision Flow, Tradeoffs)
-├── paper/                     # Research manuscript, BibTeX, and IEEE revisions
-│   ├── manuscript_revised.docx
-│   ├── manuscript_revised.pdf
-│   └── references.bib
-├── reports/                   # Audit reports, experiment protocols, and logs
-│   ├── initial_audit.md
-│   ├── experiment_protocol.md
-│   ├── change_log.md
-│   ├── results_summary.md
-│   └── limitations.md
-├── results/                   # Benchmark CSV summaries and raw telemetry JSONs
-│   ├── raw/
-│   ├── processed/
-│   └── metadata/
-├── scripts/                   # Automated benchmarking and ablation runners
-│   └── run_ablation_real_video.py
-├── src/
-│   ├── vision/                # PrioritySceneGate, dHash, motion, Florence-2 engine
-│   ├── speech/                # 4-tier preemptive audio queue & Edge-TTS engine
-│   ├── conversation/          # Dialogue assistant, contextual memory, intent mapping
-│   └── ui/                    # Gradio dashboard, minimal styles, SVG icons, HUD
-│       ├── components.py
-│       ├── events.py
-│       ├── styles.py
-│       ├── icons.py
-│       └── telemetry_renderer.py
-├── tests/                     # 29-scenario automated unit and transition test suite
-├── app.py                     # Primary web application entrypoint
-├── Dockerfile                 # Edge containerization specification
-├── pyproject.toml             # Build and packaging metadata
-├── requirements.txt           # Production dependencies
-└── README.md
-```
-
----
-
-## ⚠️ Limitations & Ethical Disclaimers
-
-1. **Academic Research Prototype:** SightLine is an academic prototype and has **not** received medical device certification (ISO 13485 / IEC 62304). It must **not** be used as a primary mobility aid or substitute for a white cane, guide dog, or trained human assistant.
-2. **Participant Validation Notice:** Validation with blind and low-vision participants is currently documented as a **proposed evaluation protocol** awaiting Institutional Review Board (IRB) approval.
-3. **Direct Optical Axis Blind-Spot:** Static obstacles matching the exact background reflectance directly along the camera optical axis may experience detection delays up to the nominal watchdog interval ($4.0\text{ s}$). Active sensor fusion (e.g., solid-state LiDAR / ToF) is recommended for high-speed navigation.
-
-Consult [`reports/limitations.md`](reports/limitations.md) for full failure mode and risk analyses.
-
----
-
-## 📄 Citation
-
-If you use SightLine in your research, please cite:
-
-```bibtex
-@article{verma2026sightline,
-  title={SightLine: Priority-Weighted Scene-Change Gating for Redundancy-Aware Assistive Vision-Language Models},
-  author={Verma, Lovnish},
-  journal={arXiv preprint},
-  year={2026}
-}
-```
-
----
-
-<p align="center">
-  <b>SightLine Project</b> &bull; Open-Source Assistive AI for Edge Computing
-</p>
+- `src/` — Implemented `PrioritySceneGate`, baseline & `+WD` gates (`src/vision/baselines.py`), Florence-2 engine, `AudioQueue`, TTS, and Gradio UI.
+- `scripts/` — Dataset curation, feature cache, equal-budget benchmark, live RTX 2050 power scheduler, figure/table builders, and `verify_ledger.py`.
+- `data_collection/PROTOCOL.md` — IRB-ready self-recording & two-annotator labeling protocol (`compute_kappa.py`, `merge_annotations.py`).
+- `results/` — Raw JSON/CSV logs (`results/raw/`) and summary tables (`results/processed/`).
+- `paper/` — Contains exclusively the latest 12-page paper deliverables (`SightLine.pdf` and `SightLine.docx`).
+- `submission_package/` — Self-contained 12-page LaTeX & reproducibility bundle (`SightLine_Submission_Final.tex`, `SightLine_Submission_Final.pdf`, `SightLine_Reproducibility_Notes.md`, `SightLine_Change_Log.md`, `SightLine_Claim_Evidence_Audit.csv`, plus `.bib`/`.cls`/`.bst`/`generated/`/`figures/`).
+- `CLAIMS_LEDGER.md`, `CHANGELOG.md`, `UNVERIFIED.md`, `SUBMISSION_NOTE.md` — Audit logs, unverified boundary items, and program chair disclosure note.

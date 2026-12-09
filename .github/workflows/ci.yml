@@ -1,0 +1,24 @@
+name: SightLine CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pillow opencv-python-headless scipy pandas pytest pyyaml
+      - name: Run unit and fast-equivalence tests
+        run: |
+          pytest tests/test_algorithm1.py tests/test_audio_queue.py tests/test_20_scenarios.py tests/test_annotations_kappa.py tests/test_baselines.py tests/test_fast_equivalence.py -v

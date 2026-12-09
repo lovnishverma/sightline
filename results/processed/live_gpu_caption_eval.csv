@@ -1,0 +1,73 @@
+clip_id,config,t_start,t_end,window_covered,caption_keyword_matched,first_caption
+via__6_youtube_c__3syWsDGhSJM,Continuous (30 fps),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,Continuous (30 fps),10.57,15.18,1,1,A street with a sidewalk that has been damaged by a car accident.
+via__6_youtube_c__3syWsDGhSJM,Continuous (30 fps),11.65,15.18,1,1,A street with a sidewalk that has been torn off.
+via__6_youtube_c__3syWsDGhSJM,Periodic (k=12),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,Periodic (k=12),10.57,15.18,1,1,A street with a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,Periodic (k=12),11.65,15.18,1,1,A street with a sidewalk that has been damaged by a car accident.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.02),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.02),10.57,15.18,1,1,A street with a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.02),11.65,15.18,1,1,A street with a sidewalk that has a crack in it.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.22) + WD,1.5,3.75,1,1,A dog is walking down the sidewalk on a rainy day.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.22) + WD,10.57,15.18,1,1,A street with a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,Glimpse-style (0.22) + WD,11.65,15.18,1,1,A car driving down a street next to a sidewalk.
+via__6_youtube_c__3syWsDGhSJM,"Reducto-style (edge, 0.20) + WD",1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,"Reducto-style (edge, 0.20) + WD",10.57,15.18,1,1,A street with a sidewalk that has been torn off.
+via__6_youtube_c__3syWsDGhSJM,"Reducto-style (edge, 0.20) + WD",11.65,15.18,1,1,A street with a sidewalk that has been torn down.
+via__6_youtube_c__3syWsDGhSJM,VisualClaw-style (0.01),1.5,3.75,1,1,A sidewalk with a sidewalk line on the side of the road.
+via__6_youtube_c__3syWsDGhSJM,VisualClaw-style (0.01),10.57,15.18,1,1,A street with a sidewalk that has been damaged by a car accident.
+via__6_youtube_c__3syWsDGhSJM,VisualClaw-style (0.01),11.65,15.18,1,1,A street with a sidewalk that has been torn off.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Open-Loop (0.38),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Open-Loop (0.38),10.57,15.18,1,1,A street with a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Open-Loop (0.38),11.65,15.18,1,1,A street with a sidewalk and a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Closed-Loop (0.38),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Closed-Loop (0.38),10.57,15.18,1,1,A street with a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,SightLine Endurance Closed-Loop (0.38),11.65,15.18,1,1,A street with a sidewalk and a car parked on the side of it.
+via__6_youtube_c__3syWsDGhSJM,SightLine++ Closed-Loop (0.34),1.5,3.75,1,1,A dog is walking down the sidewalk in the rain.
+via__6_youtube_c__3syWsDGhSJM,SightLine++ Closed-Loop (0.34),10.57,15.18,1,1,a street with cars parked on the side of it
+via__6_youtube_c__3syWsDGhSJM,SightLine++ Closed-Loop (0.34),11.65,15.18,1,1,A car is parked on the side of the road.
+via__6_youtube_c__6tBVWjElM4c,Continuous (30 fps),2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,Continuous (30 fps),25.37,28.24,1,0,a man is seen in this surveillance image from a video released by the san francisco police department
+via__6_youtube_c__6tBVWjElM4c,Periodic (k=12),2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,Periodic (k=12),25.37,28.24,1,0,a car is parked in the middle of a parking lot
+via__6_youtube_c__6tBVWjElM4c,Glimpse-style (0.02),2.88,4.33,1,1,A person holding a laptop computer in their hand.
+via__6_youtube_c__6tBVWjElM4c,Glimpse-style (0.02),25.37,28.24,1,0,a car is parked in a parking lot at night
+via__6_youtube_c__6tBVWjElM4c,Glimpse-style (0.22) + WD,2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,Glimpse-style (0.22) + WD,25.37,28.24,1,0,A parking lot filled with lots of parked cars.
+via__6_youtube_c__6tBVWjElM4c,"Reducto-style (edge, 0.20) + WD",2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,"Reducto-style (edge, 0.20) + WD",25.37,28.24,1,0,a car is parked in the middle of a parking lot
+via__6_youtube_c__6tBVWjElM4c,VisualClaw-style (0.01),2.88,4.33,1,1,A person holding a tablet computer in their hand.
+via__6_youtube_c__6tBVWjElM4c,VisualClaw-style (0.01),25.37,28.24,1,0,a car is parked on the side of the road at night
+via__6_youtube_c__6tBVWjElM4c,SightLine Endurance Open-Loop (0.38),2.88,4.33,1,1,A person holding a laptop computer in their hand.
+via__6_youtube_c__6tBVWjElM4c,SightLine Endurance Open-Loop (0.38),25.37,28.24,1,0,a car is parked in the middle of a parking lot
+via__6_youtube_c__6tBVWjElM4c,SightLine Endurance Closed-Loop (0.38),2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,SightLine Endurance Closed-Loop (0.38),25.37,28.24,1,0,a car is parked on the side of the road at night
+via__6_youtube_c__6tBVWjElM4c,SightLine++ Closed-Loop (0.34),2.88,4.33,1,1,A person holding a cell phone in their hand.
+via__6_youtube_c__6tBVWjElM4c,SightLine++ Closed-Loop (0.34),25.37,28.24,1,0,A parking lot filled with lots of parked cars.
+pas__pasvbench_000205,Continuous (30 fps),11.68,14.6,1,1,a man in shorts and a white shirt is walking through a stream
+pas__pasvbench_000205,Periodic (k=12),11.68,14.6,1,1,a woman standing in the middle of a muddy river
+pas__pasvbench_000205,Glimpse-style (0.02),11.68,14.6,1,1,a man in shorts and a white shirt is walking through a stream
+pas__pasvbench_000205,Glimpse-style (0.22) + WD,11.68,14.6,1,1,a man walking across a river next to a forest
+pas__pasvbench_000205,"Reducto-style (edge, 0.20) + WD",11.68,14.6,1,1,a man standing in the middle of a muddy road
+pas__pasvbench_000205,VisualClaw-style (0.01),11.68,14.6,1,1,a man in shorts and a white shirt is walking through a stream
+pas__pasvbench_000205,SightLine Endurance Open-Loop (0.38),11.68,14.6,1,1,a man walking through a muddy field with a dog
+pas__pasvbench_000205,SightLine Endurance Closed-Loop (0.38),11.68,14.6,1,1,a woman standing in the middle of a muddy river
+pas__pasvbench_000205,SightLine++ Closed-Loop (0.34),11.68,14.6,1,1,a man walking through a muddy field with a dog
+pas__pasvbench_000206,Continuous (30 fps),3.3,5.31,1,1,A group of men standing next to a military vehicle.
+pas__pasvbench_000206,Periodic (k=12),3.3,5.31,1,1,A group of men standing next to a tank on a road.
+pas__pasvbench_000206,Glimpse-style (0.02),3.3,5.31,1,1,A group of men standing next to a military vehicle.
+pas__pasvbench_000206,Glimpse-style (0.22) + WD,3.3,5.31,1,1,A group of men standing next to a tank on a road.
+pas__pasvbench_000206,"Reducto-style (edge, 0.20) + WD",3.3,5.31,1,1,A group of men standing next to a tank on a road.
+pas__pasvbench_000206,VisualClaw-style (0.01),3.3,5.31,1,1,A group of men standing next to a tank on a road.
+pas__pasvbench_000206,SightLine Endurance Open-Loop (0.38),3.3,5.31,1,1,A group of men standing next to a tank on a road.
+pas__pasvbench_000206,SightLine Endurance Closed-Loop (0.38),3.3,5.31,1,1,A group of men standing next to a military vehicle.
+pas__pasvbench_000206,SightLine++ Closed-Loop (0.34),3.3,5.31,1,1,A group of men standing next to a military vehicle.
+pas__pasvbench_000207,Continuous (30 fps),4.47,6.73,1,1,A traffic camera shows a traffic jam in a parking lot.
+pas__pasvbench_000207,Periodic (k=12),4.47,6.73,1,1,A view of a parking lot with cars parked in it.
+pas__pasvbench_000207,Glimpse-style (0.02),4.47,6.73,0,0,
+pas__pasvbench_000207,Glimpse-style (0.22) + WD,4.47,6.73,1,1,A view of a parking lot with cars parked in it.
+pas__pasvbench_000207,"Reducto-style (edge, 0.20) + WD",4.47,6.73,1,1,A view of a parking lot with cars parked in it.
+pas__pasvbench_000207,VisualClaw-style (0.01),4.47,6.73,1,0,A traffic camera shows a traffic jam in a parking lot.
+pas__pasvbench_000207,SightLine Endurance Open-Loop (0.38),4.47,6.73,1,1,A view of a parking lot with cars parked in it.
+pas__pasvbench_000207,SightLine Endurance Closed-Loop (0.38),4.47,6.73,1,1,A view of a parking lot with cars parked in it.
+pas__pasvbench_000207,SightLine++ Closed-Loop (0.34),4.47,6.73,1,1,A view of a parking lot with cars parked in it.

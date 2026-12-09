@@ -1,0 +1,14 @@
+{
+  "viabench_tuning_channels": [
+    "3_douyin_2_c",
+    "4_bilibili_c"
+  ],
+  "viabench_test_channels": [
+    "5_douyin_1_c",
+    "6_youtube_c",
+    "7_youtube_shorts_c"
+  ],
+  "viabench_overlapping_channels": [],
+  "viabench_overlap_count": 0,
+  "pasbench_note": "PaSBench-Video Daily Life metadata exposes no uploader or subject IDs; smarthome and smarthome_fp originate from the same overarching Toyota Smarthome source domain and are stratified 50/50 at the clip level."
+}

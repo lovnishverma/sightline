@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-04T11:41:05Z",
+  "note": "Pipeline uses src/speech/tts.py (edge-tts online or pyttsx3 SAPI5 offline), NOT Piper TTS or 30ms earcon.",
+  "audio_queue_preemption_ms": {
+    "n_trials": 100,
+    "mean_ms": 0.4007,
+    "sd_ms": 0.2307,
+    "p95_ms": 0.7556,
+    "max_ms": 0.7928
+  },
+  "offline_pyttsx3_synthesis_ms": {
+    "n_trials": 10,
+    "mean_ms": 261.58,
+    "sd_ms": 307.92,
+    "p95_ms": 704.72
+  }
+}

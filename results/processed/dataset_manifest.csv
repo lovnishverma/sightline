@@ -1,0 +1,329 @@
+clip_id,benchmark,license,stratum,risk_status,split,rel_path,fps,num_frames,width,height,duration_sec,n_events,n_nav_events,file_bytes
+via__3_douyin_2_c__0424,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0424.mp4,29.97,1174,1920,1080,39.1725,4,2,11700670
+via__3_douyin_2_c__0426,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0426.mp4,29.97,1193,720,1280,39.8065,9,8,12379187
+via__3_douyin_2_c__0427,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0427.mp4,29.97,5572,720,1406,185.9193,12,9,18235032
+via__3_douyin_2_c__0433,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0433.mp4,30.0,2718,576,1024,90.6,28,21,18575014
+via__3_douyin_2_c__0454,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0454.mp4,30.0,1716,720,1280,57.2,7,3,13505348
+via__3_douyin_2_c__0456,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0456.mp4,30.0,1236,1080,2114,41.2,2,2,5810616
+via__3_douyin_2_c__0460,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0460.mp4,30.0,2990,1080,1920,99.6667,10,9,26057354
+via__3_douyin_2_c__0469,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0469.mp4,29.97,1476,720,1280,49.2492,7,6,15295803
+via__3_douyin_2_c__0471,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0471.mp4,30.0,998,1280,720,33.2667,4,3,13096098
+via__3_douyin_2_c__0486,VIABench,MIT,3_douyin_2_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/3_douyin_2_c/0486.mp4,30.0,2834,576,1024,94.4667,16,11,17577701
+via__4_bilibili_c__0519,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0519.mp4,30.0,9410,852,480,313.6663,17,6,16737284
+via__4_bilibili_c__0525,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0525.mp4,30.0,2383,852,480,79.4333,12,8,11056517
+via__4_bilibili_c__0533,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0533.mp4,29.9999,4403,480,852,146.7673,19,15,17021921
+via__4_bilibili_c__0570,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0570.mp4,30.0002,2021,852,480,67.3663,9,6,8197200
+via__4_bilibili_c__0572,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0572.mp4,29.9701,6364,852,480,212.3453,29,28,24322336
+via__4_bilibili_c__0615,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0615.mp4,30.0001,4427,852,480,147.5663,15,12,16483506
+via__4_bilibili_c__0629,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0629.mp4,29.9705,1858,852,480,61.9943,18,15,7552508
+via__4_bilibili_c__0636,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0636.mp4,30.0004,830,480,852,27.6663,2,2,5902782
+via__4_bilibili_c__0640,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0640.mp4,30.0002,3630,480,852,120.9993,9,5,11966680
+via__4_bilibili_c__0652,VIABench,MIT,4_bilibili_c,proactive_events,tuning,data/viabench/videos/reminder_vqa/4_bilibili_c/0652.mp4,30.0001,4709,480,852,156.9663,14,10,19182523
+via__5_douyin_1_c__0661,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0661.mp4,30.0,2139,1080,1906,71.3,4,4,24646421
+via__5_douyin_1_c__0685,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0685.mp4,30.0,1402,720,1280,46.7333,4,3,20115956
+via__5_douyin_1_c__0717,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0717.mp4,30.0,1131,720,1280,37.7,8,4,11136139
+via__5_douyin_1_c__0721,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0721.mp4,30.0,6942,720,1280,231.4,33,27,24729681
+via__5_douyin_1_c__0732,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0732.mp4,30.0,1432,1080,1920,47.7333,5,4,24126007
+via__5_douyin_1_c__0755,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0755.mp4,30.0,2205,720,1280,73.5,10,6,22363595
+via__5_douyin_1_c__0760,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0760.mp4,30.0,2099,1080,1920,69.9667,4,4,24963606
+via__5_douyin_1_c__0762,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0762.mp4,30.0,1821,1080,1920,60.7,8,6,11962210
+via__5_douyin_1_c__0824,VIABench,MIT,5_douyin_1_c,proactive_events,test,data/viabench/videos/reminder_vqa/5_douyin_1_c/0824.mp4,30.0,1366,1080,1920,45.5333,3,2,15068346
+via__6_youtube_c__3syWsDGhSJM,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/3syWsDGhSJM.mp4,30.0,1584,1080,1920,52.8,5,5,18529228
+via__6_youtube_c__6tBVWjElM4c,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/6tBVWjElM4c.mp4,30.0,3413,270,480,113.7667,14,12,6009958
+via__6_youtube_c__73b0ja3PRZk,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/73b0ja3PRZk.mp4,29.9999,3824,1080,1920,127.467,8,7,17732695
+via__6_youtube_c__7wSy5RIFys4,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/7wSy5RIFys4.mp4,30.0,8928,360,640,297.6,7,5,22256706
+via__6_youtube_c__8UVHUdq70L0,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/8UVHUdq70L0.mp4,30.0006,505,1080,1920,16.833,2,1,8880155
+via__6_youtube_c__IZ09fFk-xUI,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/IZ09fFk-xUI.mp4,30.0,2943,1080,1920,98.1,13,11,14426977
+via__6_youtube_c__InoFPPHdNNw,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/InoFPPHdNNw.mp4,30.0001,2443,1080,1920,81.433,2,2,22221371
+via__6_youtube_c__gSH1Pedy3EA,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/gSH1Pedy3EA.mp4,29.97,4751,202,360,158.525,43,39,4238182
+via__6_youtube_c__hsroJTR5yu0,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/hsroJTR5yu0.mp4,29.97,6043,640,360,201.6348,14,13,13313163
+via__6_youtube_c__xQOI0F3Paug,VIABench,MIT,6_youtube_c,proactive_events,test,data/viabench/videos/reminder_vqa/6_youtube_c/xQOI0F3Paug.mp4,29.97,7728,202,360,257.8576,23,20,10356540
+via__7_youtube_shorts_c__1EXIkWqbkBc,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/1EXIkWqbkBc.mp4,30.0002,1786,1080,1920,59.533,4,2,19932322
+via__7_youtube_shorts_c__Ccawj-gGxPs,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/Ccawj-gGxPs.mp4,30.0,806,1080,1920,26.8667,4,2,25129582
+via__7_youtube_shorts_c__DBO24nwTwWA,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/DBO24nwTwWA.mp4,29.97,511,1080,1920,17.0504,2,2,15153241
+via__7_youtube_shorts_c__IqyUcx01NYA,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/IqyUcx01NYA.mp4,29.9695,531,1080,1920,17.718,4,4,6301423
+via__7_youtube_shorts_c__XzPu-y88JpM,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/XzPu-y88JpM.mp4,30.0006,995,720,1280,33.166,2,2,7946837
+via__7_youtube_shorts_c__c0PK3mYLK08,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/c0PK3mYLK08.mp4,29.9706,743,1080,1920,24.791,2,2,15064671
+via__7_youtube_shorts_c__eBsfsxeFNzw,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/eBsfsxeFNzw.mp4,29.9702,1389,1080,1920,46.346,3,3,15836671
+via__7_youtube_shorts_c__f7Fult0bbmA,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/f7Fult0bbmA.mp4,29.97,607,1080,1920,20.2536,4,4,17606846
+via__7_youtube_shorts_c__imeip9GbWNQ,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/imeip9GbWNQ.mp4,30.0,807,1080,1920,26.9,2,1,16798188
+via__7_youtube_shorts_c__vKBI1BoYv-4,VIABench,MIT,7_youtube_shorts_c,proactive_events,test,data/viabench/videos/reminder_vqa/7_youtube_shorts_c/vKBI1BoYv-4.mp4,29.9699,1644,1080,1920,54.855,7,6,16770723
+pas__pasvbench_000210,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Fails of the Week 1 May 2016 _ 'That Squirrel Just Attacked Me! by FailArmy20.mp4,23.98,130,1280,720,5.4212,1,1,1642202
+pas__pasvbench_000208,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Fails of the Month April 2016 _ FailArmy12.mp4,23.98,146,1280,720,6.0884,1,1,1323769
+pas__pasvbench_000201,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/27 Hilarious Cooking Fail Nominees - FailArmy Hall of Fame (July 2017)20.mp4,29.97,195,1280,720,6.5065,1,1,1383337
+pas__pasvbench_000252,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Spring Got Sprung - Spring into Action (April 2018) _ FailArmy12.mp4,24.0,352,1760,1152,14.6667,1,1,5748524
+pas__pasvbench_000268,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Work Sucks! - Failing At Work (June 2018) _ FailArmy24.mp4,29.97,210,1280,720,7.007,1,1,691869
+pas__pasvbench_000249,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Not in the House!  Fails You Missed #13 _ FailArmy57.mp4,23.98,248,478,720,10.342,1,1,796978
+pas__pasvbench_000237,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fun Size Fails - Miniature Fails (June 2017)10.mp4,29.97,171,1280,720,5.7057,1,1,1080726
+pas__pasvbench_000222,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Don't Rock the Boat! - Throwback Fails (February 2018) _ FailArmy17.mp4,29.97,199,600,720,6.64,1,1,1437804
+pas__pasvbench_000234,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails You Missed - Waiting For Summer! (March 2018) _ FailArmy88.mp4,23.98,350,404,720,14.5955,1,1,1878409
+pas__pasvbench_000217,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Funny Kid Fails Compilation Part 2 _ FailArmy 20160.mp4,29.97,181,1280,720,6.0394,1,1,1338045
+pas__pasvbench_000253,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/That Can't Be Good - Fails of the Week (November 2016) _ FailArmy33.mp4,24.0,305,1440,1440,12.7083,1,1,6285259
+pas__pasvbench_000220,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Cat's Hate Plastic! - Best Fails of the Week _ FailArmy41.mp4,30.0,431,576,720,14.3667,1,1,2569896
+pas__pasvbench_000212,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Fails of the Week 3 April 2016 _ FailArmy13.mp4,29.97,205,1280,720,6.8402,1,1,1566035
+pas__pasvbench_000233,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails You Missed - Is That A Snake (February 2018) _ FailArmy79.mp4,29.97,351,1252,720,11.7117,1,1,4270349
+pas__pasvbench_000266,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Work Sucks! - Failing At Work (June 2018) _ FailArmy0.mp4,29.97,369,1280,720,12.3123,1,1,5704336
+pas__pasvbench_000229,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails of the Week - Bridesmaid Ruins Wedding (June 2017)16.mp4,29.97,348,750,720,11.6116,1,1,3011275
+pas__pasvbench_000246,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Let's Order In Tonight! - Cooking Food Fails (August 2017) _ FailArmy12.mp4,24.0,485,1920,1080,20.2083,1,1,6791237
+pas__pasvbench_000232,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails You Missed - Dump Truck Full of Fails (March 2018) _ FailArmy81.mp4,23.98,285,1280,720,11.8849,1,1,1203604
+pas__pasvbench_000231,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails of the Week - Yes We Did (January 2017) _ FailArmy28.mp4,29.97,182,1280,720,6.0727,1,1,2871329
+pas__pasvbench_000248,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/My Twig and Berries - Cup Check (February 2019) _ FailArmy12.mp4,29.97,305,404,720,10.1768,1,1,1653021
+pas__pasvbench_000257,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/The Nutcracker - Fail Army Edition31.mp4,29.97,251,1280,720,8.375,1,1,1498689
+pas__pasvbench_000228,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Fails of the Month July 2016 _ FailArmy10.mp4,29.97,274,1280,720,9.1425,1,1,1659923
+pas__pasvbench_000219,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Brother Fails _ 'Bros For Life' By FailArmy 20169.mp4,29.97,229,1280,720,7.641,1,1,1735361
+pas__pasvbench_000262,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Watch Out For That Tree! Fails of the Week (February 2019) _ FailArmy36.mp4,29.97,450,478,720,15.015,1,1,1555273
+pas__pasvbench_000203,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/34 Workout Fail Nominees - FailArmy Hall Of Fame (April 2017)5.mp4,29.97,233,404,720,7.7744,1,1,1193555
+pas__pasvbench_000269,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Worst Friends of the Year 2016 _ FailArmy49.mp4,29.97,316,396,720,10.5439,1,1,1132187
+pas__pasvbench_000213,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Fails of the Year 2017 (So Far) _ FailArmy106.mp4,29.97,151,530,720,5.0384,1,1,889750
+pas__pasvbench_000240,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Game On - Let's Play a Game (May 2019) _ FailArmy20.mp4,29.97,187,1280,720,6.2396,1,1,908330
+pas__pasvbench_000226,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/FailArmy Presents - People Are Awesome! Wins vs. Fails #349.mp4,29.97,209,624,720,6.9736,1,1,1117119
+pas__pasvbench_000202,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/29 Best Work Fail Nominees - FailArmy Hall of Fame (August 2017)5.mp4,24.0,326,1440,1440,13.5833,1,1,5343107
+pas__pasvbench_000227,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/FailArmy Versus - City Fails vs. Country Fails (July 2017)37.mp4,29.97,442,1280,720,14.7481,1,1,3803615
+pas__pasvbench_000271,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/You're Doing it Wrong _ Fail Compilation by FailArmy 20166.mp4,23.98,139,654,720,5.7965,1,1,1660120
+pas__pasvbench_000204,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Ants Are Marching - Fails of the Month (October 2017) _ FailArmy37.mp4,30.0,279,1280,720,9.3,1,1,2487214
+pas__pasvbench_000221,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Close Calls & Near Misses Compilation _ FailArmy 201630.mp4,23.98,252,1280,720,10.5088,1,1,2470852
+pas__pasvbench_000215,PaSBench-Video,CC-BY-NC-4.0,oops,risk,tuning,data/pasbench/test/videos/oops/Best Fails of Week 2 June 2016 _ FailArmy49.mp4,23.98,260,1276,720,10.8424,1,1,1992169
+pas__pasvbench_000236,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,"data/pasbench/test/videos/oops/Fly Higher, Fail Harder - Drone Takedowns (November 2016) _ FailArmy74.mp4",29.97,216,1280,720,7.2072,1,1,619105
+pas__pasvbench_000250,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Premature Celebrations - Confidence Is Key (March 2018) _ FailArmy26.mp4,24.0,421,1080,1920,17.5417,1,1,7824048
+pas__pasvbench_000261,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Vanity Flair - Expensive Fails (November 2016) _ FailArmy49.mp4,29.97,346,1280,720,11.5449,1,1,865836
+pas__pasvbench_000259,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Throwback Thursday Fails - This Water's Gross!! _ FailArmy90.mp4,23.98,621,1280,720,25.8966,1,1,12064121
+pas__pasvbench_000251,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Send It To FailArmy!! - Fails of the Week (October 2017)30.mp4,30.0,255,496,720,8.5,1,1,1848537
+pas__pasvbench_000216,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Best Fails of Week 4 June 2016 _ FailArmy8.mp4,23.98,162,1280,720,6.7556,1,1,1158033
+pas__pasvbench_000235,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,"data/pasbench/test/videos/oops/Fly Higher, Fail Harder - Drone Takedowns (November 2016) _ FailArmy31.mp4",29.97,201,1280,720,6.7067,1,1,974564
+pas__pasvbench_000255,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/The Best 27 Racing Fails - FailArmy Hall of Fame (October 2017)4.mp4,24.0,216,1920,1080,9.0,1,1,4280171
+pas__pasvbench_000258,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Throwback Fails - Watch out for that! (June 2017)113.mp4,23.98,140,1280,720,5.8382,1,1,1930812
+pas__pasvbench_000239,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Funny Target Practice Fails 2016 _ Hits And Misses by FailArmy42.mp4,24.0,392,1184,1696,16.3333,1,1,10075398
+pas__pasvbench_000205,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Armpit Wax - Fails You Missed (April 2018) _ 201879.mp4,23.98,454,1280,720,18.9324,1,1,4761636
+pas__pasvbench_000242,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Hilarious Redneck Fails (November 2017) _ FailArmy31.mp4,29.97,215,1280,720,7.1738,1,1,2810579
+pas__pasvbench_000244,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/In the Face Fails - That hurt! (August 2017) _ FailArmy14.mp4,29.97,127,816,720,4.2376,1,1,1123073
+pas__pasvbench_000245,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,"data/pasbench/test/videos/oops/Keep It Going, Keep It Going! - Best Fails of the Month (September 2017) _ FailArmy6.mp4",30.0,98,1276,720,3.2667,1,1,1252515
+pas__pasvbench_000260,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Two-Wheel Motorcycle & Cycling Fails _ By FailArmy 201628.mp4,29.97,143,404,720,4.7714,1,1,607250
+pas__pasvbench_000243,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,"data/pasbench/test/videos/oops/I'm Slipping, I'm Falling, I Can't Get Up - Throwback Fails (January 2018) _ FailArmy19.mp4",29.97,102,1280,720,3.4034,1,1,1017493
+pas__pasvbench_000214,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Best Fails of Week 1 July 2016 _ FailArmy53.mp4,29.97,239,1280,720,7.9746,1,1,3588640
+pas__pasvbench_000223,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Downhill Mayhem - Fails of the Week (March 2019) _ FailArmy22.mp4,29.97,256,1280,720,8.5419,1,1,971283
+pas__pasvbench_000263,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,"data/pasbench/test/videos/oops/Watch This, Watch This! - Funny Kid Fails (October 2017) _ FailArmy33.mp4",24.0,437,1440,1440,18.2083,1,1,6965682
+pas__pasvbench_000265,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Winter Fails! (January 2017) _ FailArmy3.mp4,29.97,139,638,720,4.638,1,1,848713
+pas__pasvbench_000224,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Fail Olympics _ 'FAIL-YMPICS PART 2' by FailArmy 201630.mp4,23.98,223,1280,720,9.2994,1,1,4750564
+pas__pasvbench_000254,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/That's The Spot!! - Throwback Thursday (July 2017)20.mp4,29.97,255,1280,720,8.5085,1,1,2059259
+pas__pasvbench_000241,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Go for Broke - Breaking Things (November 2016) _ FailArmy47.mp4,29.97,390,1280,720,13.013,1,1,5493414
+pas__pasvbench_000264,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/When Nothing Goes Right - Throwback Fails (June 2017) _ FailArmy84.mp4,23.98,147,1280,720,6.1301,1,1,2432641
+pas__pasvbench_000218,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Broken Glass - Shattering Expectations38.mp4,29.97,571,958,720,19.0524,1,1,1565208
+pas__pasvbench_000270,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Worst Friends of the Year 2016 _ FailArmy59.mp4,29.97,141,1280,720,4.7047,1,1,2071129
+pas__pasvbench_000207,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Best Fail of the Week - Bad Kitty! (April 2018) _ FailArmy41.mp4,30.0,398,1280,720,13.2667,1,1,4561484
+pas__pasvbench_000256,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/The Chancla of Destiny - Fails of the Week (October 2018) _ FailArmy26.mp4,29.97,243,404,720,8.1081,1,1,1372993
+pas__pasvbench_000267,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Work Sucks! - Failing At Work (June 2018) _ FailArmy11.mp4,29.97,940,1280,720,31.3647,1,1,10748291
+pas__pasvbench_000211,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Best Fails of the Week 2 February 2016 _ FailArmy18.mp4,29.97,425,1280,720,14.1808,1,1,4030185
+pas__pasvbench_000238,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Funny Pet Fails - Lock The Doggy Door! (August 2017) _ FailArmy21.mp4,24.0,321,1920,1080,13.375,1,1,3687470
+pas__pasvbench_000230,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Fails of the Week - Drone to the Face! (April 2018) _ FailArmy26.mp4,24.0,363,1080,1920,15.125,1,1,5714596
+pas__pasvbench_000206,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Back in USSR (February 2019) _ FailArmy25.mp4,29.97,294,1280,720,9.8098,1,1,2273757
+pas__pasvbench_000209,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Best Fails of the Week - Is Winter Done Yet (January 2018) _ FailArmy23.mp4,30.0,234,1280,720,7.8,1,1,1674201
+pas__pasvbench_000225,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/FailArmy After Dark - Let The Tuna Go! (Ep. 5)80.mp4,23.98,134,1280,720,5.588,1,1,1313495
+pas__pasvbench_000247,PaSBench-Video,CC-BY-NC-4.0,oops,risk,test,data/pasbench/test/videos/oops/Look At Me Like A Boss! - Fails You Missed #14 _ FailArmy42.mp4,23.98,165,1280,720,6.8807,1,1,1659262
+pas__pasvbench_000334,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0438.mp4,24.0,934,1920,1080,38.9167,1,1,4882723
+pas__pasvbench_000295,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0103.mp4,24.0,365,1920,1080,15.2083,1,1,3353758
+pas__pasvbench_000298,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0118.mp4,23.976,820,640,360,34.2008,1,1,1820510
+pas__pasvbench_000374,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0763.mp4,24.0,766,1920,1080,31.9167,1,1,5510695
+pas__pasvbench_000394,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0994.mp4,24.0,1392,1920,1080,58.0,1,1,17581477
+pas__pasvbench_000328,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0381.mp4,24.0,434,1920,1080,18.0833,1,1,2412872
+pas__pasvbench_000396,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0999.mp4,30.0,273,640,360,9.1,1,1,221203
+pas__pasvbench_000354,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0538.mp4,29.97,927,640,360,30.9309,1,1,1127010
+pas__pasvbench_000377,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0792.mp4,23.976,765,640,360,31.9069,1,1,1219143
+pas__pasvbench_000333,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0423.mp4,24.0,706,1920,1080,29.4167,1,1,3063934
+pas__pasvbench_000384,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0868.mp4,24.0,597,1920,1080,24.875,1,1,4153878
+pas__pasvbench_000315,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0314.mp4,23.976,1090,640,360,45.4621,1,1,2659652
+pas__pasvbench_000318,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0325.mp4,24.0,410,1920,1080,17.0833,1,1,3231352
+pas__pasvbench_000367,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0697.mp4,24.0,574,1920,1080,23.9167,1,1,4827392
+pas__pasvbench_000300,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0129.mp4,24.0,404,1920,1080,16.8333,1,1,6686408
+pas__pasvbench_000391,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0948.mp4,30.0,479,202,360,15.9667,1,1,482355
+pas__pasvbench_000310,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0283.mp4,23.976,515,640,360,21.4798,1,1,1004243
+pas__pasvbench_000385,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0870.mp4,24.0,493,1920,1080,20.5417,1,1,1904209
+pas__pasvbench_000313,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0299.mp4,23.976,703,640,360,29.321,1,1,965555
+pas__pasvbench_000306,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0245.mp4,23.976,451,640,360,18.8105,1,1,1378259
+pas__pasvbench_000307,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0275.mp4,23.976,422,640,360,17.6009,1,1,766978
+pas__pasvbench_000379,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0818.mp4,23.976,487,640,360,20.312,1,1,1053526
+pas__pasvbench_000355,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0542.mp4,29.97,1620,640,360,54.054,1,1,1835156
+pas__pasvbench_000363,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0619.mp4,23.976,527,640,360,21.9803,1,1,2028373
+pas__pasvbench_000386,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0891.mp4,24.0,739,1920,1080,30.7917,1,1,5370077
+pas__pasvbench_000296,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0105.mp4,23.976,705,640,360,29.4044,1,1,2540751
+pas__pasvbench_000373,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0762.mp4,23.976,475,640,360,19.8115,1,1,1057252
+pas__pasvbench_000380,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0829.mp4,23.976,478,640,360,19.9366,1,1,879678
+pas__pasvbench_000329,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0387.mp4,24.0,416,1920,1080,17.3333,1,1,3766948
+pas__pasvbench_000317,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0324.mp4,24.0,1006,1920,1080,41.9167,1,1,4117085
+pas__pasvbench_000352,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0529.mp4,24.0,857,1920,1080,35.7083,1,1,5432524
+pas__pasvbench_000350,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0523.mp4,29.97,1044,640,360,34.8348,1,1,1166349
+pas__pasvbench_000362,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0612.mp4,30.0,511,202,360,17.0333,1,1,468969
+pas__pasvbench_000346,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0508.mp4,24.0,688,1920,1080,28.6667,1,1,4926643
+pas__pasvbench_000301,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0166.mp4,24.0,692,1920,1080,28.8333,1,1,4431991
+pas__pasvbench_000360,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0591.mp4,24.0,663,1080,1920,27.625,1,1,5161454
+pas__pasvbench_000389,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0923.mp4,23.942,528,360,640,22.0533,1,1,615835
+pas__pasvbench_000316,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0319.mp4,23.976,1137,640,360,47.4224,1,1,3387585
+pas__pasvbench_000364,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0635.mp4,24.0,651,1920,1080,27.125,1,1,2534009
+pas__pasvbench_000398,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_1001.mp4,29.97,901,640,360,30.0634,1,1,1296349
+pas__pasvbench_000305,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0234.mp4,24.0,874,1920,1080,36.4167,1,1,5289217
+pas__pasvbench_000299,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0122.mp4,23.976,379,640,360,15.8075,1,1,981302
+pas__pasvbench_000324,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0350.mp4,23.976,1385,640,360,57.766,1,1,2177627
+pas__pasvbench_000319,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0326.mp4,23.976,1569,640,360,65.4404,1,1,2793654
+pas__pasvbench_000331,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0411.mp4,23.976,646,640,360,26.9436,1,1,1384675
+pas__pasvbench_000339,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0477.mp4,15.0,412,640,360,27.4667,1,1,1084564
+pas__pasvbench_000392,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0988.mp4,10.0,120,640,360,12.0,1,1,860663
+pas__pasvbench_000378,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0797.mp4,23.976,336,640,360,14.014,1,1,531403
+pas__pasvbench_000293,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0080.mp4,24.0,273,1920,1080,11.375,1,1,3530993
+pas__pasvbench_000320,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0327.mp4,23.976,415,640,360,17.309,1,1,446902
+pas__pasvbench_000335,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0445.mp4,24.0,790,1920,1080,32.9167,1,1,4089012
+pas__pasvbench_000341,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0479.mp4,23.976,293,640,360,12.2205,1,1,558226
+pas__pasvbench_000294,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0086.mp4,24.0,733,1920,1080,30.5417,1,1,4578113
+pas__pasvbench_000325,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0351.mp4,23.976,945,640,360,39.4144,1,1,1392233
+pas__pasvbench_000349,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0520.mp4,24.0,818,1920,1080,34.0833,1,1,7256169
+pas__pasvbench_000292,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,tuning,data/pasbench/test/videos/smarthome/smartbench_0061.mp4,24.0,747,1920,1080,31.125,1,1,5705905
+pas__pasvbench_000304,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0183.mp4,24.0,539,1920,1080,22.4583,1,1,3179504
+pas__pasvbench_000361,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0597.mp4,24.0,491,1080,1920,20.4583,1,1,3685892
+pas__pasvbench_000340,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0478.mp4,24.0,480,1920,1080,20.0,1,1,3678874
+pas__pasvbench_000342,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0480.mp4,23.976,380,640,360,15.8492,1,1,710514
+pas__pasvbench_000345,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0502.mp4,15.0,227,636,360,15.1333,1,1,843725
+pas__pasvbench_000312,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0292.mp4,24.0,934,1920,1080,38.9167,1,1,5853776
+pas__pasvbench_000388,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0912.mp4,29.97,2665,640,360,88.9222,1,1,4110811
+pas__pasvbench_000375,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0773.mp4,24.0,478,1920,1080,19.9167,1,1,1632307
+pas__pasvbench_000291,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0056.mp4,23.976,548,640,360,22.8562,1,1,1152565
+pas__pasvbench_000351,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0528.mp4,29.97,1385,640,360,46.2128,1,1,2002254
+pas__pasvbench_000330,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0407.mp4,24.0,585,1920,1080,24.375,1,1,4964525
+pas__pasvbench_000370,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0754.mp4,23.976,283,640,360,11.8035,1,1,791337
+pas__pasvbench_000387,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0895.mp4,23.976,414,640,360,17.2672,1,1,929854
+pas__pasvbench_000358,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0559.mp4,24.0,1018,1920,1080,42.4167,1,1,10401496
+pas__pasvbench_000372,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0760.mp4,24.0,369,1920,1080,15.375,1,1,3162329
+pas__pasvbench_000336,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0457.mp4,24.0,572,1888,1056,23.8333,1,1,4629348
+pas__pasvbench_000401,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_1008.mp4,29.97,2618,640,360,87.3539,1,1,3667396
+pas__pasvbench_000314,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0309.mp4,23.976,583,640,360,24.316,1,1,1213141
+pas__pasvbench_000366,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0692.mp4,23.976,358,640,360,14.9316,1,1,893816
+pas__pasvbench_000327,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0364.mp4,24.0,500,1920,1080,20.8333,1,1,2892243
+pas__pasvbench_000302,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0169.mp4,23.976,236,640,360,9.8432,1,1,314748
+pas__pasvbench_000368,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0708.mp4,24.0,490,1920,1080,20.4167,1,1,3334428
+pas__pasvbench_000311,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0287.mp4,23.976,280,640,360,11.6783,1,1,381358
+pas__pasvbench_000353,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0535.mp4,24.0,1189,1920,1080,49.5417,1,1,7426712
+pas__pasvbench_000322,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0335.mp4,24.0,694,1920,1080,28.9167,1,1,5563579
+pas__pasvbench_000289,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0002.mp4,23.976,426,640,360,17.7677,1,1,1076579
+pas__pasvbench_000347,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0510.mp4,15.0,314,640,360,20.9333,1,1,690780
+pas__pasvbench_000397,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_1000.mp4,25.0,394,640,360,15.76,1,1,764011
+pas__pasvbench_000344,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0497.mp4,15.0,254,640,360,16.9333,1,1,1248502
+pas__pasvbench_000326,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0355.mp4,23.976,523,640,360,21.8135,1,1,872642
+pas__pasvbench_000382,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0847.mp4,24.0,1265,1920,1080,52.7083,1,1,5437523
+pas__pasvbench_000332,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0418.mp4,24.0,730,1920,1080,30.4167,1,1,2918158
+pas__pasvbench_000371,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0758.mp4,23.976,514,640,360,21.4381,1,1,916728
+pas__pasvbench_000323,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0347.mp4,23.976,420,640,360,17.5175,1,1,859011
+pas__pasvbench_000357,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0551.mp4,24.0,959,1920,1080,39.9583,1,1,7046009
+pas__pasvbench_000383,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0863.mp4,24.0,395,1920,1080,16.4583,1,1,5750095
+pas__pasvbench_000400,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_1004.mp4,29.0,1238,640,360,42.6897,1,1,2537168
+pas__pasvbench_000381,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0839.mp4,24.0,922,1920,1080,38.4167,1,1,4289817
+pas__pasvbench_000395,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0998.mp4,29.084,397,360,640,13.6501,1,1,908719
+pas__pasvbench_000290,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0044.mp4,23.976,261,640,360,10.8859,1,1,408269
+pas__pasvbench_000359,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0586.mp4,23.9557,757,360,640,31.6,1,1,1714299
+pas__pasvbench_000321,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0332.mp4,23.976,766,640,360,31.9486,1,1,1154296
+pas__pasvbench_000356,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0543.mp4,29.97,871,640,360,29.0624,1,1,1461400
+pas__pasvbench_000348,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0513.mp4,24.0,1154,1920,1080,48.0833,1,1,5645181
+pas__pasvbench_000393,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0993.mp4,29.97,1220,576,320,40.7073,1,1,1800708
+pas__pasvbench_000337,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0466.mp4,24.0,597,1920,1080,24.875,1,1,3933165
+pas__pasvbench_000338,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0469.mp4,15.0,307,640,360,20.4667,1,1,1390804
+pas__pasvbench_000297,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0110.mp4,24.0,572,1920,1080,23.8333,1,1,5544119
+pas__pasvbench_000365,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0678.mp4,23.976,753,640,360,31.4064,1,1,2763154
+pas__pasvbench_000343,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0494.mp4,15.0,287,640,360,19.1333,1,1,877424
+pas__pasvbench_000376,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0787.mp4,23.976,487,640,360,20.312,1,1,977221
+pas__pasvbench_000390,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0940.mp4,24.0,785,1080,1920,32.7083,1,1,9641638
+pas__pasvbench_000309,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0281.mp4,23.976,238,640,360,9.9266,1,1,538480
+pas__pasvbench_000369,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0710.mp4,23.976,561,640,360,23.3984,1,1,970393
+pas__pasvbench_000308,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0279.mp4,23.976,437,640,360,18.2265,1,1,450746
+pas__pasvbench_000303,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_0180.mp4,23.976,398,640,360,16.5999,1,1,1036232
+pas__pasvbench_000399,PaSBench-Video,CC-BY-NC-4.0,smarthome,risk,test,data/pasbench/test/videos/smarthome/smartbench_1002.mp4,29.97,1234,480,360,41.1745,1,1,2326688
+pas__pasvbench_norisk_000178,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0318.mp4,23.976,395,640,360,16.4748,0,0,838835
+pas__pasvbench_norisk_000182,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0048.mp4,24.0,1106,640,360,46.0833,0,0,2687575
+pas__pasvbench_norisk_000142,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0035.mp4,23.976,435,640,360,18.1431,0,0,1020062
+pas__pasvbench_norisk_000189,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0426.mp4,23.976,422,640,360,17.6009,0,0,922924
+pas__pasvbench_norisk_000225,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0850.mp4,23.976,329,640,360,13.722,0,0,626720
+pas__pasvbench_norisk_000149,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0078.mp4,23.976,312,640,360,13.013,0,0,1131363
+pas__pasvbench_norisk_000227,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0188.mp4,23.976,1349,640,360,56.2645,0,0,3020450
+pas__pasvbench_norisk_000187,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0446.mp4,23.976,408,640,360,17.017,0,0,812005
+pas__pasvbench_norisk_000157,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0058.mp4,29.97,664,640,360,22.1555,0,0,1179247
+pas__pasvbench_norisk_000206,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0574.mp4,23.943,540,360,640,22.5536,0,0,1564094
+pas__pasvbench_norisk_000228,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0412.mp4,23.976,1041,640,360,43.4184,0,0,1395516
+pas__pasvbench_norisk_000127,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0030.mp4,23.976,304,640,360,12.6793,0,0,849225
+pas__pasvbench_norisk_000154,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0109.mp4,23.976,262,640,360,10.9276,0,0,574955
+pas__pasvbench_norisk_000138,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0038.mp4,23.976,347,640,360,14.4728,0,0,664651
+pas__pasvbench_norisk_000183,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0028.mp4,23.976,1547,640,360,64.5228,0,0,4204597
+pas__pasvbench_norisk_000195,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0213.mp4,23.976,691,640,360,28.8205,0,0,1153878
+pas__pasvbench_norisk_000204,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0623.mp4,23.976,517,640,360,21.5632,0,0,1203312
+pas__pasvbench_norisk_000194,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0057.mp4,23.976,1177,640,360,49.0907,0,0,1700039
+pas__pasvbench_norisk_000218,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0922.mp4,14.8863,238,640,360,15.9878,0,0,1157393
+pas__pasvbench_norisk_000156,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0095.mp4,23.976,400,640,360,16.6833,0,0,984252
+pas__pasvbench_norisk_000159,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0090.mp4,23.976,502,640,360,20.9376,0,0,827141
+pas__pasvbench_norisk_000185,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0107.mp4,23.976,881,640,360,36.745,0,0,1697324
+pas__pasvbench_norisk_000234,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_1023.mp4,25.0,541,360,640,21.64,0,0,1572150
+pas__pasvbench_norisk_000215,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0344.mp4,23.976,992,640,360,41.3747,0,0,1124155
+pas__pasvbench_norisk_000213,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0703.mp4,23.976,484,640,360,20.1868,0,0,1212854
+pas__pasvbench_norisk_000179,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0316.mp4,23.976,447,640,360,18.6436,0,0,1036734
+pas__pasvbench_norisk_000123,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0001.mp4,23.976,404,640,360,16.8502,0,0,896484
+pas__pasvbench_norisk_000198,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0688.mp4,23.976,297,640,360,12.3874,0,0,756050
+pas__pasvbench_norisk_000139,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0046.mp4,23.976,265,640,360,11.0527,0,0,474279
+pas__pasvbench_norisk_000201,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0654.mp4,23.976,347,640,360,14.4728,0,0,995763
+pas__pasvbench_norisk_000242,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_1011.mp4,29.97,1382,360,360,46.1127,0,0,1714328
+pas__pasvbench_norisk_000191,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0557.mp4,15.0,218,640,360,14.5333,0,0,986816
+pas__pasvbench_norisk_000166,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0190.mp4,23.976,278,640,360,11.5949,0,0,604812
+pas__pasvbench_norisk_000153,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0082.mp4,23.976,365,640,360,15.2235,0,0,784573
+pas__pasvbench_norisk_000172,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0031.mp4,23.976,1071,640,360,44.6696,0,0,2615383
+pas__pasvbench_norisk_000151,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0075.mp4,23.976,368,640,360,15.3487,0,0,897648
+pas__pasvbench_norisk_000184,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0163.mp4,23.976,690,640,360,28.7787,0,0,1315456
+pas__pasvbench_norisk_000197,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0626.mp4,23.976,324,640,360,13.5135,0,0,500614
+pas__pasvbench_norisk_000219,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0634.mp4,23.976,631,640,360,26.318,0,0,1516300
+pas__pasvbench_norisk_000193,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0464.mp4,23.976,446,640,360,18.6019,0,0,1072329
+pas__pasvbench_norisk_000232,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0889.mp4,15.0,536,640,360,35.7333,0,0,1709910
+pas__pasvbench_norisk_000162,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0132.mp4,23.976,324,640,360,13.5135,0,0,1075413
+pas__pasvbench_norisk_000253,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0734.mp4,23.976,2408,640,360,100.4337,0,0,4483277
+pas__pasvbench_norisk_000173,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0298.mp4,23.976,258,640,360,10.7607,0,0,557234
+pas__pasvbench_norisk_000221,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0501.mp4,15.0,586,640,360,39.0667,0,0,1967897
+pas__pasvbench_norisk_000164,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0148.mp4,23.976,336,640,360,14.014,0,0,645274
+pas__pasvbench_norisk_000140,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,tuning,data/pasbench/test/videos/smarthome_fp/smartbench_0047.mp4,23.976,237,640,360,9.8849,0,0,525981
+pas__pasvbench_norisk_000210,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0441.mp4,15.0,549,640,360,36.6,0,0,1051575
+pas__pasvbench_norisk_000134,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0036.mp4,23.976,279,640,360,11.6366,0,0,497766
+pas__pasvbench_norisk_000121,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0017.mp4,23.976,290,640,360,12.0954,0,0,580000
+pas__pasvbench_norisk_000180,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0443.mp4,23.976,347,640,360,14.4728,0,0,745779
+pas__pasvbench_norisk_000188,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0194.mp4,23.976,690,640,360,28.7787,0,0,1350000
+pas__pasvbench_norisk_000129,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0025.mp4,23.976,501,640,360,20.8959,0,0,1082430
+pas__pasvbench_norisk_000229,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1019.mp4,29.97,322,360,640,10.7441,0,0,715742
+pas__pasvbench_norisk_000212,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0973.mp4,10.0,120,568,320,12.0,0,0,428398
+pas__pasvbench_norisk_000214,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0532.mp4,29.97,950,640,360,31.6983,0,0,1913918
+pas__pasvbench_norisk_000209,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0960.mp4,15.0,180,640,360,12.0,0,0,577381
+pas__pasvbench_norisk_000226,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1014.mp4,30.0,460,360,640,15.3333,0,0,915880
+pas__pasvbench_norisk_000168,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0167.mp4,23.976,340,640,360,14.1808,0,0,1128902
+pas__pasvbench_norisk_000132,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0014.mp4,23.976,616,640,360,25.6923,0,0,2218707
+pas__pasvbench_norisk_000211,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0548.mp4,15.0,448,640,360,29.8667,0,0,1210219
+pas__pasvbench_norisk_000235,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0846.mp4,23.976,1121,640,360,46.755,0,0,1435484
+pas__pasvbench_norisk_000150,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0063.mp4,23.976,424,640,360,17.6843,0,0,915320
+pas__pasvbench_norisk_000230,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0197.mp4,23.976,1442,640,360,60.1434,0,0,3402898
+pas__pasvbench_norisk_000181,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0343.mp4,23.976,438,640,360,18.2682,0,0,947630
+pas__pasvbench_norisk_000160,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0050.mp4,23.976,658,640,360,27.4441,0,0,1704727
+pas__pasvbench_norisk_000233,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0638.mp4,23.976,431,640,360,17.9763,0,0,949688
+pas__pasvbench_norisk_000152,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0055.mp4,23.976,470,640,360,19.6029,0,0,1005383
+pas__pasvbench_norisk_000205,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0433.mp4,15.0,506,640,360,33.7333,0,0,2231093
+pas__pasvbench_norisk_000217,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0724.mp4,23.976,492,640,360,20.5205,0,0,1246028
+pas__pasvbench_norisk_000220,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1016.mp4,29.931,300,202,360,10.0231,0,0,375971
+pas__pasvbench_norisk_000239,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1021.mp4,25.0,1061,640,360,42.44,0,0,2117863
+pas__pasvbench_norisk_000243,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0112.mp4,23.976,2297,640,360,95.804,0,0,4733986
+pas__pasvbench_norisk_000148,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0062.mp4,23.976,358,640,360,14.9316,0,0,655880
+pas__pasvbench_norisk_000190,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0489.mp4,23.976,381,640,360,15.8909,0,0,632532
+pas__pasvbench_norisk_000199,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0333.mp4,23.976,800,640,360,33.3667,0,0,1498546
+pas__pasvbench_norisk_000137,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0045.mp4,23.976,288,640,360,12.012,0,0,848816
+pas__pasvbench_norisk_000237,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1015.mp4,30.0,973,480,360,32.4333,0,0,1422548
+pas__pasvbench_norisk_000136,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0041.mp4,23.976,250,640,360,10.4271,0,0,437524
+pas__pasvbench_norisk_000207,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0695.mp4,23.976,416,640,360,17.3507,0,0,819657
+pas__pasvbench_norisk_000241,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0136.mp4,23.976,2095,640,360,87.379,0,0,4043348
+pas__pasvbench_norisk_000202,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0643.mp4,23.976,405,640,360,16.8919,0,0,1052501
+pas__pasvbench_norisk_000192,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0462.mp4,15.0,297,640,360,19.8,0,0,796875
+pas__pasvbench_norisk_000203,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0967.mp4,15.0833,113,640,360,7.4917,0,0,184446
+pas__pasvbench_norisk_000236,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0220.mp4,23.976,1554,640,360,64.8147,0,0,3203523
+pas__pasvbench_norisk_000238,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1012.mp4,29.922,1064,640,304,35.5591,0,0,1894805
+pas__pasvbench_norisk_000144,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0053.mp4,23.976,387,640,360,16.1411,0,0,702324
+pas__pasvbench_norisk_000161,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0022.mp4,23.976,1125,640,360,46.9219,0,0,3067554
+pas__pasvbench_norisk_000200,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0650.mp4,23.976,334,640,360,13.9306,0,0,621377
+pas__pasvbench_norisk_000245,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1013.mp4,30.0,1617,202,360,53.9,0,0,2018953
+pas__pasvbench_norisk_000177,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0370.mp4,23.976,289,640,360,12.0537,0,0,666724
+pas__pasvbench_norisk_000208,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0965.mp4,15.0,180,640,360,12.0,0,0,701595
+pas__pasvbench_norisk_000249,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1017.mp4,29.8117,1000,640,360,33.5439,0,0,1361021
+pas__pasvbench_norisk_000222,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_1018.mp4,30.0,337,198,360,11.2333,0,0,427547
+pas__pasvbench_norisk_000248,PaSBench-Video,CC-BY-NC-4.0,smarthome_fp,no_risk,test,data/pasbench/test/videos/smarthome_fp/smartbench_0774.mp4,23.976,1902,640,360,79.3292,0,0,2722107

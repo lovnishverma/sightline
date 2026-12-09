@@ -1,0 +1,36 @@
+Configuration,Scenario,Inv_Mean,Inv_SD,Supp_Pct,Dyn_Recall_Pct,Mean_Delay_Frames
+Continuous (30 fps),Scenario A (Static + Noise),200.0,0.0,0.0,100.0,0.0
+Continuous (30 fps),Scenario B (Ambulatory Drift),200.0,0.0,0.0,100.0,0.0
+Continuous (30 fps),Scenario C (Hazard Onset & Tracking),200.0,0.0,0.0,100.0,0.0
+Continuous (30 fps),Scenario D (Text-Dense Inspection),200.0,0.0,0.0,100.0,0.0
+Continuous (30 fps),Scenario E (Dynamic Illumination),200.0,0.0,0.0,100.0,0.0
+Periodic (k=6),Scenario A (Static + Noise),34.0,0.0,83.0,100.0,0.0
+Periodic (k=6),Scenario B (Ambulatory Drift),34.0,0.0,83.0,100.0,2.0
+Periodic (k=6),Scenario C (Hazard Onset & Tracking),34.0,0.0,83.0,100.0,2.0
+Periodic (k=6),Scenario D (Text-Dense Inspection),34.0,0.0,83.0,100.0,2.0
+Periodic (k=6),Scenario E (Dynamic Illumination),34.0,0.0,83.0,100.0,2.0
+Periodic (k=12),Scenario A (Static + Noise),17.0,0.0,91.5,100.0,0.0
+Periodic (k=12),Scenario B (Ambulatory Drift),17.0,0.0,91.5,0.0,
+Periodic (k=12),Scenario C (Hazard Onset & Tracking),17.0,0.0,91.5,100.0,2.0
+Periodic (k=12),Scenario D (Text-Dense Inspection),17.0,0.0,91.5,65.31,2.0
+Periodic (k=12),Scenario E (Dynamic Illumination),17.0,0.0,91.5,0.0,
+Exact dHash (eps=0),Scenario A (Static + Noise),200.0,0.0,0.0,100.0,0.0
+Exact dHash (eps=0),Scenario B (Ambulatory Drift),200.0,0.0,0.0,100.0,0.0
+Exact dHash (eps=0),Scenario C (Hazard Onset & Tracking),200.0,0.0,0.0,100.0,0.0
+Exact dHash (eps=0),Scenario D (Text-Dense Inspection),200.0,0.0,0.0,100.0,0.0
+Exact dHash (eps=0),Scenario E (Dynamic Illumination),200.0,0.0,0.0,100.0,0.0
+"SightLine Default (1D, tau=0.18, eps=7)",Scenario A (Static + Noise),1.0,0.0,99.5,100.0,0.0
+"SightLine Default (1D, tau=0.18, eps=7)",Scenario B (Ambulatory Drift),72.0,0.0,64.0,100.0,0.0
+"SightLine Default (1D, tau=0.18, eps=7)",Scenario C (Hazard Onset & Tracking),1.0,0.0,99.5,0.0,
+"SightLine Default (1D, tau=0.18, eps=7)",Scenario D (Text-Dense Inspection),1.0,0.0,99.5,0.0,
+"SightLine Default (1D, tau=0.18, eps=7)",Scenario E (Dynamic Illumination),1.0,0.0,99.5,0.0,
+"SightLine Adaptive (T=60/6, 1D, eps=7)",Scenario A (Static + Noise),4.0,0.0,98.0,100.0,0.0
+"SightLine Adaptive (T=60/6, 1D, eps=7)",Scenario B (Ambulatory Drift),72.0,0.0,64.0,100.0,0.0
+"SightLine Adaptive (T=60/6, 1D, eps=7)",Scenario C (Hazard Onset & Tracking),15.0,0.0,92.5,100.0,0.0
+"SightLine Adaptive (T=60/6, 1D, eps=7)",Scenario D (Text-Dense Inspection),34.0,0.0,83.0,100.0,2.0
+"SightLine Adaptive (T=60/6, 1D, eps=7)",Scenario E (Dynamic Illumination),6.0,0.0,97.0,100.0,0.0
+SightLine++ (2D + ROI + Adaptive 60/6),Scenario A (Static + Noise),4.0,0.0,98.0,100.0,0.0
+SightLine++ (2D + ROI + Adaptive 60/6),Scenario B (Ambulatory Drift),55.0,0.0,72.5,100.0,0.0
+SightLine++ (2D + ROI + Adaptive 60/6),Scenario C (Hazard Onset & Tracking),23.6,0.52,88.2,100.0,0.0
+SightLine++ (2D + ROI + Adaptive 60/6),Scenario D (Text-Dense Inspection),34.0,0.0,83.0,100.0,2.0
+SightLine++ (2D + ROI + Adaptive 60/6),Scenario E (Dynamic Illumination),10.0,0.0,95.0,100.0,0.0

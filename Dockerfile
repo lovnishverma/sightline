@@ -17,4 +17,4 @@ ENV PYTHONUNBUFFERED=1
 
 EXPOSE 7860
 
-CMD ["python", "-m", "app.main"]
+CMD ["python", "app.py"]

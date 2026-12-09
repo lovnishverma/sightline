@@ -1,0 +1,13 @@
+Method,Param_Spec,Grid_Size,Grid_Candidates,Selected,Best_J
+Naive Frame-Diff-style,tau,8,{0.02..0.22},"{""tau"": 0.05}",88.03
+Naive Frame-Diff-style + WD,tau (+WD 60/6),8,{0.02..0.22},"{""tau"": 0.22}",95.11
+1D Threshold dHash (eps=0),tau,8,{0.04..0.32},"{""tau"": 0.12}",88.14
+1D Threshold dHash (eps=0) + WD,tau (+WD 60/6),8,{0.04..0.32},"{""tau"": 0.32}",94.51
+Glimpse-style,tau (1-in-flight),8,{0.01..0.22},"{""tau"": 0.02}",95.71
+Glimpse-style + WD,tau (+WD 60/6),8,{0.01..0.22},"{""tau"": 0.22}",96.55
+Reducto-style,"feature, tau",8,edge{0.03..0.20}+pix{0.03..0.18},"{""feature"": ""pixel"", ""tau"": 0.18}",87.37
+Reducto-style + WD,"feature, tau (+WD)",8,edge{0.03..0.20}+pix{0.03..0.18},"{""feature"": ""edge"", ""tau"": 0.2}",92.52
+VisualClaw-style,tau (h_dedup=6),8,{0.01..0.22},"{""tau"": 0.01, ""h_dedup"": 6}",85.34
+VisualClaw-style + WD,tau (+WD 60/6),8,{0.01..0.22},"{""tau"": 0.22, ""h_dedup"": 6}",95.11
+SightLine Endurance (1D),"tau (eps=7, +WD)",8,{0.10..0.38},"{""tau"": 0.38, ""eps"": 7.0, ""t_amb"": 60, ""t_act"": 6, ""t_cool"": 6}",95.14
+SightLine++ (2D+ROI),"tau (eps=7, +WD)",8,{0.10..0.34},"{""tau"": 0.34, ""eps"": 7.0, ""t_amb"": 60, ""t_act"": 6, ""t_cool"": 6}",93.59

@@ -1,0 +1,46 @@
+# SightLine Task-Conditioned Gating Profiles and Benchmark Defaults
+seed: 42
+target_fps: 30.0
+preview_resolution: [160, 120]
+vlm_model: "microsoft/Florence-2-base"
+vlm_service_ms_nominal: 380.0
+
+profiles:
+  endurance_1d:
+    alpha: 0.25
+    beta: 0.20
+    gamma: 0.30
+    delta: 0.25
+    use_2d_hash: false
+    use_roi_motion: false
+    adaptive_watchdog: true
+    t_ambient: 60
+    t_active: 6
+    cooldown_interval: 6
+
+  safety_priority_2d_roi:
+    alpha: 0.25
+    beta: 0.20
+    gamma: 0.30
+    delta: 0.25
+    use_2d_hash: true
+    use_roi_motion: true
+    roi_grid: 4
+    adaptive_watchdog: true
+    t_ambient: 60
+    t_active: 6
+    cooldown_interval: 6
+
+  document_ocr:
+    alpha: 0.40
+    beta: 0.45
+    gamma: 0.10
+    delta: 0.05
+    threshold: 0.10
+    eps: 7.0
+    use_2d_hash: false
+    use_roi_motion: false
+    adaptive_watchdog: true
+    t_ambient: 150
+    t_active: 30
+    cooldown_interval: 15
